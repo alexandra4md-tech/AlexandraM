@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMM | Александра Молчан</title>
+    <meta name="description" content="Кейс Bright Minds Montessori: многостраничный сайт международной Монтессори-школы, UI-kit, адаптивный дизайн и фирменная полиграфия.">
+    <link rel="icon" type="image/svg+xml" href="images/AM.svg">
+    <link rel="apple-touch-icon" href="images/AM.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Montserrat:wght@400;500;600;700;800&family=Tenor+Sans&family=Unbounded:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="case-bmm-styles.css">
+    <script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="case-page">
+
+    <a href="#main" class="skip-link">Перейти к содержанию</a>
+    <div class="custom-cursor" id="cursor" aria-hidden="true"></div>
+    <div class="custom-scrollbar" id="customScrollbar" aria-hidden="true"></div>
+
+    <!-- ХЕДЕР -->
+    <header class="case-header">
+        <a href="index.html" class="logo">Александра Молчан</a>
+        <nav class="case-nav" id="case-nav" aria-label="Разделы кейса">
+            <a href="#about">О проекте</a>
+            <a href="#goals">Задача</a>
+            <a href="#audience">Аудитория</a>
+            <a href="#ui">UI-Kit</a>
+            <a href="#site">Сайт</a>
+            <a href="#identity">Айдентика</a>
+        </nav>
+        <button class="case-burger" id="case-burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="case-nav">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <a href="index.html" class="back-home"><span class="back-arrow" aria-hidden="true">←</span> На главную</a>
+
+    <main id="main">
+
+        <!-- ИНТРО -->
+        <section class="case-hero">
+            <div class="case-hero-inner">
+                <div class="case-hero-text">
+                    <p class="case-tagline">Кейс · Web &amp; Identity · Минск</p>
+                    <h1 class="case-title">Bright Minds <span class="hl">Montessori</span></h1>
+                    <p class="case-subtitle">Многостраничный сайт и фирменный стиль международной Монтессори-школы: прозрачная информация для родителей, адаптивные страницы и печатная продукция в единой айдентике.</p>
+                    <ul class="case-tags">
+                        <li class="case-tag tag-lime">Web-сайт</li>
+                        <li class="case-tag tag-peach">UI/UX Design</li>
+                        <li class="case-tag tag-white">Branding &amp; Print</li>
+                    </ul>
+                    <ul class="case-meta">
+                        <li><span>Роль</span><b>UI/UX и графический дизайнер</b></li>
+                        <li><span>Инструменты</span><b>Figma, Adobe Photoshop, Adobe Illustrator, InDesign</b></li>
+                    </ul>
+                </div>
+                <div class="case-hero-visual">
+                    <img class="hero-art" src="images/BMM/blok 1.png" alt="Bright Minds Montessori — сайт и фирменный стиль, общий вид проекта" fetchpriority="high" decoding="async">
+                    <span class="hs-star hs-star-1" aria-hidden="true">✦</span>
+                    <span class="hs-star hs-star-2" aria-hidden="true">✦</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 01 О ПРОЕКТЕ -->
+        <section id="about" class="case-section">
+            <div class="section-head" data-reveal>
+                <span class="section-index">01</span>
+                <h2>О проекте</h2>
+            </div>
+            <img class="about-logo" src="images/BMM/logo.png" alt="Логотип Bright Minds Montessori" loading="lazy" decoding="async" data-reveal>
+            <p class="lead-text" data-reveal>Bright Minds Montessori — международная школа раннего развития для детей от 18 месяцев до 12 лет. Обучение проходит полностью на английском языке по методике Марии Монтессори.</p>
+            <p class="section-lead" data-reveal style="--rd:.08s">Это не просто детский сад или школа, а уникальное пространство, где дети из разных стран растут в атмосфере принятия, независимости и любознательности. Школа объединяет лучшие мировые практики, создавая безопасную среду для гармоничного развития личности ребёнка.</p>
+        </section>
+
+        <!-- 02 ЗАДАЧА И ЦЕЛЬ -->
+        <section id="goals" class="case-section">
+            <div class="section-head" data-reveal>
+                <span class="section-index">02</span>
+                <h2>Задача и цель</h2>
+            </div>
+            <div class="goals-grid">
+                <article class="goal-card" style="--goal-accent:var(--bmm-sky); --goal-ink:var(--bmm-blue)" data-reveal>
+                    <span class="goal-kicker"><span aria-hidden="true">✦</span> Задача</span>
+                    <h3>Многостраничный сайт школы</h3>
+                    <p>Предоставить иностранным семьям (экспатам) полную и прозрачную информацию о философии школы, учебных программах и условиях поступления. Сайт должен стать главным инструментом формирования доверия к бренду и удобной площадкой для сбора заявок от потенциальных клиентов.</p>
+                </article>
+                <article class="goal-card" style="--goal-accent:var(--bmm-orange); --goal-ink:var(--bmm-orange-ink); --rd:.1s" data-reveal>
+                    <span class="goal-kicker"><span aria-hidden="true">✦</span> Цель</span>
+                    <h3>Доверие и заявки на поступление</h3>
+                    <p>Создать премиальный, логичный и понятный сайт для иностранных семей. Сформировать доверие к школе и увеличить количество заявок на поступление.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- 03 ЦЕЛЕВАЯ АУДИТОРИЯ -->
+        <section id="audience" class="case-section">
+            <div class="section-head" data-reveal>
+                <span class="section-index">03</span>
+                <h2>Целевая аудитория</h2>
+            </div>
+            <p class="section-lead" data-reveal>Три сегмента семей — с разными мотивами выбора и общими требованиями к безопасности, прозрачности и качеству образования.</p>
+            <div class="audience-grid">
+                <article class="persona-card aud-card" data-reveal>
+                    <div class="persona-avatar avatar-sky" aria-hidden="true">Э</div>
+                    <div class="persona-body">
+                        <span class="aud-seg" style="--seg:var(--bmm-sky)">Экспаты</span>
+                        <h4>Иностранные семьи</h4>
+                        <dl>
+                            <div>
+                                <dt>Кто это</dt>
+                                <dd>Семья переехала в другую страну и обустраивает жизнь с нуля.</dd>
+                            </div>
+                            <div class="row-pain">
+                                <dt>Главная боль</dt>
+                                <dd>Языковой барьер и адаптация: ребёнку сложно войти в новую среду без стресса и потери темпа развития.</dd>
+                            </div>
+                            <div class="row-need">
+                                <dt>Что ищут</dt>
+                                <dd>Привычную западную методику (Монтессори), англоязычную среду и мягкое вливание ребёнка в новую культуру.</dd>
+                            </div>
+                        </dl>
+                    </div>
+                </article>
+                <article class="persona-card aud-card" style="--rd:.1s" data-reveal>
+                    <div class="persona-avatar avatar-yellow" aria-hidden="true">М</div>
+                    <div class="persona-body">
+                        <span class="aud-seg" style="--seg:var(--bmm-yellow)">Мультикультурные</span>
+                        <h4>Смешанные семьи</h4>
+                        <dl>
+                            <div>
+                                <dt>Кто это</dt>
+                                <dd>Один или оба супруга — иностранцы, но семья живёт здесь постоянно.</dd>
+                            </div>
+                            <div class="row-pain">
+                                <dt>Главная боль</dt>
+                                <dd>Ребёнок растёт «между культур»: языки семьи и среды не совпадают, и второй язык рискует остаться пассивным.</dd>
+                            </div>
+                            <div class="row-need">
+                                <dt>Что хотят</dt>
+                                <dd>Двуязычную среду, глобальное мышление и воспитание в духе международного сообщества.</dd>
+                            </div>
+                        </dl>
+                    </div>
+                </article>
+                <article class="persona-card aud-card" style="--rd:.2s" data-reveal>
+                    <div class="persona-avatar avatar-green" aria-hidden="true">П</div>
+                    <div class="persona-body">
+                        <span class="aud-seg" style="--seg:var(--bmm-green)">Премиум-сегмент</span>
+                        <h4>Местные семьи с высоким доходом</h4>
+                        <dl>
+                            <div>
+                                <dt>Кто это</dt>
+                                <dd>Родители, которые не хотят отдавать ребёнка в обычную школу.</dd>
+                            </div>
+                            <div class="row-pain">
+                                <dt>Главная боль</dt>
+                                <dd>Большие классы и «средняя» программа: ребёнок скучает, его таланты не замечают, а сильные педагоги разбросаны по всему городу.</dd>
+                            </div>
+                            <div class="row-need">
+                                <dt>Что ищут</dt>
+                                <dd>Элитное образование на английском, безопасность, малые группы и углублённое развитие — шахматы, логопед, творчество — для подготовки к поступлению в зарубежные вузы.</dd>
+                            </div>
+                        </dl>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- 04 UI-KIT -->
+        <section id="ui" class="case-section">
+            <div class="section-head" data-reveal>
+                <span class="section-index">04</span>
+                <h2>UI-Kit</h2>
+            </div>
+            <p class="section-lead" data-reveal>Глубокий синий — главный цвет: он отвечает за текст и ключевые фоны. Тёплый белый — воздух и подложки. Зелёный, жёлтый, оранжевый и небесный — акценты, иллюстрации и состояния компонентов.</p>
+
+            <p class="sub-label" data-reveal><span aria-hidden="true">✦</span>Цвет</p>
+            <ul class="palette" data-reveal>
+                <li>
+                    <button class="color-chip" type="button" data-hex="#5D8748" style="--chip:#5D8748" aria-label="Скопировать HEX #5D8748 — Рост">
+                        <span class="chip-swatch"></span>
+                        <span class="chip-name">Рост</span>
+                        <span class="chip-hex">#5D8748</span>
+                        <span class="chip-hint">Клик — копировать</span>
+                    </button>
+                </li>
+                <li>
+                    <button class="color-chip" type="button" data-hex="#F4BD3F" style="--chip:#F4BD3F" aria-label="Скопировать HEX #F4BD3F — Солнце">
+                        <span class="chip-swatch"></span>
+                        <span class="chip-name">Солнце</span>
+                        <span class="chip-hex">#F4BD3F</span>
+                        <span class="chip-hint">Клик — копировать</span>
+                    </button>
+                </li>
+                <li>
+                    <button class="color-chip" type="button" data-hex="#E57C3A" style="--chip:#E57C3A" aria-label="Скопировать HEX #E57C3A — Энергия">
+                        <span class="chip-swatch"></span>
+                        <span class="chip-name">Энергия</span>
+                        <span class="chip-hex">#E57C3A</span>
+                        <span class="chip-hint">Клик — копировать</span>
+                    </button>
+                </li>
+                <li>
+                    <button class="color-chip" type="button" data-hex="#43ABDE" style="--chip:#43ABDE" aria-label="Скопировать HEX #43ABDE — Небо">
+                        <span class="chip-swatch"></span>
+                        <span class="chip-name">Небо</span>
+                        <span class="chip-hex">#43ABDE</span>
+                        <span class="chip-hint">Клик — копировать</span>
+                    </button>
+                </li>
+                <li>
+                    <button class="color-chip" type="button" data-hex="#134466" style="--chip:#134466" aria-label="Скопировать HEX #134466 — Доверие">
+                        <span class="chip-swatch"></span>
+                        <span class="chip-name">Доверие</span>
+                        <span class="chip-hex">#134466</span>
+                        <span class="chip-hint">Клик — копировать</span>
+                    </button>
+                </li>
+                <li>
+                    <button class="color-chip" type="button" data-hex="#FCF9F4" style="--chip:#FCF9F4" aria-label="Скопировать HEX #FCF9F4 — Тепло">
+                        <span class="chip-swatch"></span>
+                        <span class="chip-name">Тепло</span>
+                        <span class="chip-hex">#FCF9F4</span>
+                        <span class="chip-hint">Клик — копировать</span>
+                    </button>
+                </li>
+            </ul>
+
+            <p class="sub-label" data-reveal><span aria-hidden="true">✦</span>Типографика</p>
+            <div class="type-showcase" data-reveal>
+                <div class="alpha-strip" aria-hidden="true">
+                    <div class="alpha-track">
+                        A B C D E F G H I J K L M N O P Q R S T U V W X Y Z&nbsp;<span class="alpha-star">✦</span>&nbsp;A B C D E F G H I J K L M N O P Q R S T U V W X Y Z&nbsp;<span class="alpha-star">✦</span>&nbsp;A B C D E F G H I J K L M N O P Q R S T U V W X Y Z&nbsp;<span class="alpha-star">✦</span>&nbsp;A B C D E F G H I J K L M N O P Q R S T U V W X Y Z&nbsp;<span class="alpha-star">✦</span>&nbsp;A B C D E F G H I J K L M N O P Q R S T U V W X Y Z&nbsp;<span class="alpha-star">✦</span>&nbsp;A B C D E F G H I J K L M N O P Q R S T U V W X Y Z&nbsp;<span class="alpha-star">✦</span>&nbsp;
+                    </div>
+                </div>
+                <div class="font-name-wrap">
+                    <h3 class="font-name">MONTSERRAT</h3>
+                    <p class="font-note">Основной шрифт сайта — геометричный гротеск с открытыми формами: нейтральный и современный, уверенно читается и в крупных заголовках, и в мелком тексте интерфейса.</p>
+                </div>
+                <div class="alpha-strip" aria-hidden="true">
+                    <div class="alpha-track reverse">
+                        А Б В Г Д Е Ё Ж З И Й К Л М Н О П Р С Т У Ф Х Ц Ч Ш Щ Ъ Ы Ь Э Ю Я&nbsp;<span class="alpha-star">✦</span>&nbsp;А Б В Г Д Е Ё Ж З И Й К Л М Н О П Р С Т У Ф Х Ц Ч Ш Щ Ъ Ы Ь Э Ю Я&nbsp;<span class="alpha-star">✦</span>&nbsp;А Б В Г Д Е Ё Ж З И Й К Л М Н О П Р С Т У Ф Х Ц Ч Ш Щ Ъ Ы Ь Э Ю Я&nbsp;<span class="alpha-star">✦</span>&nbsp;А Б В Г Д Е Ё Ж З И Й К Л М Н О П Р С Т У Ф Х Ц Ч Ш Щ Ъ Ы Ь Э Ю Я&nbsp;<span class="alpha-star">✦</span>&nbsp;А Б В Г Д Е Ё Ж З И Й К Л М Н О П Р С Т У Ф Х Ц Ч Ш Щ Ъ Ы Ь Э Ю Я&nbsp;<span class="alpha-star">✦</span>&nbsp;А Б В Г Д Е Ё Ж З И Й К Л М Н О П Р С Т У Ф Х Ц Ч Ш Щ Ъ Ы Ь Э Ю Я&nbsp;<span class="alpha-star">✦</span>&nbsp;
+                    </div>
+                </div>
+            </div>
+
+            <p class="sub-label" data-reveal><span aria-hidden="true">✦</span>Кнопки и состояния</p>
+            <figure class="artifact artifact-plain" data-reveal>
+                <img src="images/BMM/ui-kit.png" alt="UI-kit сайта Bright Minds Montessori: кнопки и их состояния" loading="lazy" decoding="async">
+            </figure>
+        </section>
+
+        <!-- 05 САЙТ ШКОЛЫ -->
+        <section id="site" class="site-section">
+            <div class="section-inner">
+                <div class="section-head on-dark" data-reveal>
+                    <span class="section-index">05</span>
+                    <h2>Сайт школы</h2>
+                </div>
+                <p class="section-lead on-dark" data-reveal>Один сайт — две версии: полные десктопные страницы и компактная мобильная адаптация. Переключайте режимы, чтобы посмотреть все экраны.</p>
+
+                <div class="site-controls" data-reveal>
+                    <div class="version-switch" role="tablist" aria-label="Версия сайта">
+                        <button class="version-btn active" id="tab-desktop" type="button" role="tab" aria-selected="true" aria-controls="panel-desktop" data-version="desktop">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+                            Десктоп <span class="v-count">7</span>
+                        </button>
+                        <button class="version-btn" id="tab-mobile" type="button" role="tab" aria-selected="false" aria-controls="panel-mobile" data-version="mobile" tabindex="-1">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+                            Мобильная <span class="v-count">8</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- ДЕСКТОП -->
+                <div class="site-panel active" id="panel-desktop" role="tabpanel" aria-labelledby="tab-desktop">
+                    <div class="shots-grid shots-desktop">
+                        <figure class="shot" style="--i:0">
+                            <img src="images/BMM/desctop 1.png" alt="Десктопная версия — экран 1" loading="lazy" decoding="async">
+                            <figcaption class="shot-cap">Экран 01</figcaption>
+                        </figure>
+                        <figure class="shot" style="--i:1">
+                            <img src="images/BMM/desctop 1.1.png" alt="Десктопная версия — экран 1, продолжение" loading="lazy" decoding="async">
+                            <figcaption class="shot-cap">Экран 01 · продолжение</figcaption>
+                        </figure>
+                        <figure class="shot" style="--i:2">
+                            <img src="images/BMM/desctop 2.png" alt="Десктопная версия — экран 2" loading="lazy" decoding="async">
+                            <figcaption class="shot-cap">Экран 02</figcaption>
+                        </figure>
+                        <figure class="shot" style="--i:3">
+                            <img src="images/BMM/desctop 2.1.png" alt="Десктопная версия — экран 2, продолжение" loading="lazy" decoding="async">
+                            <figcaption class="shot-cap">Экран 02 · продолжение</figcaption>
+                        </figure>
+                        <figure class="shot" style="--i:4">
+                            <img src="images/BMM/desctop 3.png" alt="Десктопная версия — экран 3" loading="lazy" decoding="async">
+                            <figcaption class="shot-cap">Экран 03</figcaption>
+                        </figure>
+                        <figure class="shot" style="--i:5">
+                            <img src="images/BMM/desctop 4.png" alt="Десктопная версия — экран 4" loading="lazy" decoding="async">
+                            <figcaption class="shot-cap">Экран 04</figcaption>
+                        </figure>
+                        <figure class="shot" style="--i:6">
+                            <img src="images/BMM/desctop 5.png" alt="Десктопная версия — экран 5" loading="lazy" decoding="async">
+                            <figcaption class="shot-cap">Экран 05</figcaption>
+                        </figure>
+                    </div>
+                </div>
+
+                <!-- МОБИЛЬНАЯ -->
+                <div class="site-panel" id="panel-mobile" role="tabpanel" aria-labelledby="tab-mobile" hidden>
+                    <div class="shots-grid shots-mobile">
+                        <figure class="shot" style="--i:0">
+                            <img src="images/BMM/mobile 1.png" alt="Мобильная версия — экран 1" loading="lazy" decoding="async">
+                            <figcaption class="shot-cap">Экран 01</figcaption>
+                        </figure>
+                        <figure class="shot" style="--i:1">
+                            <img src="images/BMM/mobile 1.1.png" alt="Мобильная версия — экран 1, продолжение" loading="lazy" decoding="async">
+                            <figcaption class="shot-cap">Экран 01 · продолжение</figcaption>
+                        </figure>
+                        <figure class="shot" style="--i:2">
+                            <img src="images/BMM/mobile 1.2.png" alt="Мобильная версия — экран 1, продолжение 2" loading="lazy" decoding="async">
+                            <figcaption class="shot-cap">Экран 01 · продолжение 2</figcaption>
+                        </figure>
+                        <figure class="shot" style="--i:3">
+                            <img src="images/BMM/mobile 1.3.png" alt="Мобильная версия — экран 1, продолжение 3" loading="lazy" decoding="async">
+                            <figcaption class="shot-cap">Экран 01 · продолжение 3</figcaption>
+                        </figure>
+                        <figure class="shot" style="--i:4">
+                            <img src="images/BMM/mobile 2.png" alt="Мобильная версия — экран 2" loading="lazy" decoding="async">
+                            <figcaption class="shot-cap">Экран 02</figcaption>
+                        </figure>
+                        <figure class="shot" style="--i:5">
+                            <img src="images/BMM/mobile 3.png" alt="Мобильная версия — экран 3" loading="lazy" decoding="async">
+                            <figcaption class="shot-cap">Экран 03</figcaption>
+                        </figure>
+                        <figure class="shot" style="--i:6">
+                            <img src="images/BMM/mobile 4.png" alt="Мобильная версия — экран 4" loading="lazy" decoding="async">
+                            <figcaption class="shot-cap">Экран 04</figcaption>
+                        </figure>
+                        <figure class="shot" style="--i:7">
+                            <img src="images/BMM/mobile 5.png" alt="Мобильная версия — экран 5" loading="lazy" decoding="async">
+                            <figcaption class="shot-cap">Экран 05</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 06 АЙДЕНТИКА И ПОЛИГРАФИЯ -->
+        <section id="identity" class="case-section">
+            <div class="section-head" data-reveal>
+                <span class="section-index">06</span>
+                <h2>Айдентика и полиграфия</h2>
+            </div>
+            <p class="section-lead" data-reveal>Фирменный стиль продолжается за пределами экрана: канцелярия, визитки и почтовая полиграфия в единой палитре школы. Макеты подготовлены к печати с учётом вылетов и цветовых профилей.</p>
+            <div class="marketing-grid">
+                <figure class="mkt mkt-wide" data-reveal>
+                    <img src="images/BMM/book &amp; pen.png" alt="Фирменный блокнот и ручка Bright Minds Montessori" loading="lazy" decoding="async">
+                    <figcaption>Блокнот и ручка</figcaption>
+                </figure>
+                <figure class="mkt mkt-half" data-reveal>
+                    <img src="images/BMM/card.png" alt="Визитка школы Bright Minds Montessori" loading="lazy" decoding="async">
+                    <figcaption>Визитка</figcaption>
+                </figure>
+                <figure class="mkt mkt-half" style="--rd:.1s" data-reveal>
+                    <img src="images/BMM/add.png" alt="Промо-материалы школы Bright Minds Montessori" loading="lazy" decoding="async">
+                    <figcaption>Промо-материалы</figcaption>
+                </figure>
+                <div class="mkt-pair">
+                    <figure class="mkt mkt-half" data-reveal>
+                        <img src="images/BMM/postal letters bmm.png" alt="Фирменные почтовые конверты и письма Bright Minds Montessori" loading="lazy" decoding="async">
+                        <figcaption>Почтовые конверты</figcaption>
+                    </figure>
+                    <figure class="mkt mkt-half" style="--rd:.1s" data-reveal>
+                        <img src="images/BMM/questionnaire bmm.png" alt="Анкета для поступления в школу Bright Minds Montessori" loading="lazy" decoding="async">
+                        <figcaption>Анкета</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- ФИНАЛ -->
+        <section class="case-final">
+            <h2 data-reveal>Спасибо за внимание ✦</h2>
+            <p data-reveal style="--rd:.08s">Больше проектов — в общем портфолио.</p>
+            <div class="final-buttons" data-reveal style="--rd:.16s">
+                <a href="index.html#cases" class="btn btn-white">← Ко всем кейсам</a>
+                <a href="index.html#contacts" class="btn btn-dark">Связаться со мной ↗</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- ФУТЕР -->
+    <footer class="case-footer">
+        <span>© 2026 Александра Молчан</span>
+        <button class="to-top" id="to-top" type="button">Наверх <span class="to-top-arrow" aria-hidden="true">↑</span></button>
+    </footer>
+
+    <!-- TOAST -->
+    <div class="toast" id="toast" role="status" aria-live="polite">
+        <span class="toast-icon" aria-hidden="true">✓</span>
+        <span id="toast-msg">Скопировано!</span>
+        <button class="toast-close" id="toast-close" type="button" aria-label="Закрыть уведомление">×</button>
+    </div>
+
+    <script src="case-bmm-script.js"></script>
+</body>
+</html>

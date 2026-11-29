@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CURE — Mobile App | Александра Молчан</title>
+<meta name="description" content="Кейс CURE — онлайн-аптека: UX/UI мобильного приложения, исследование пользователей, прототипы, UI-стиль и рекламная кампания.">
+    <!-- FAVICON -->
+    <link rel="icon" type="image/svg+xml" href="images/AM.svg">
+    <link rel="apple-touch-icon" href="images/AM.svg">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="case-styles.css">
+</head>
+<body class="case-page">
+
+<a class="skip-link" href="#main">Перейти к содержанию</a>
+
+<!-- ================= ХЕДЕР ================= -->
+<header class="case-header">
+  <a class="logo" href="index.html">Александра Молчан</a>
+  <nav class="case-nav" id="case-nav" aria-label="Разделы кейса">
+    <a href="#about">О проекте</a>
+    <a href="#process">Процесс</a>
+    <a href="#wireframes">Прототипы</a>
+    <a href="#ui">UI-стиль</a>
+    <a href="#result">Результат</a>
+    <a href="#marketing">Маркетинг</a>
+  </nav>
+  <button class="case-burger" id="case-burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="case-nav">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+</header>
+
+<a class="back-home" href="index.html"><span class="back-arrow" aria-hidden="true">←</span> На главную</a>
+
+<main id="main">
+
+  <!-- ================= ИНТРО ================= -->
+  <section class="case-hero">
+    <div class="case-hero-inner">
+      <div class="case-hero-copy">
+        <p class="case-tagline">Кейс · Mobile App · Минск</p>
+        <h1 class="case-title">Онлайн-аптека <span class="hl">CURE</span></h1>
+        <p class="case-subtitle">Разработка мобильного интерфейса, исследование пользователей и рекламная кампания для современной аптечной платформы.</p>
+        <ul class="case-tags">
+          <li class="case-tag tag-lime">Mobile App</li>
+          <li class="case-tag tag-peach">UX/UI Design</li>
+          <li class="case-tag tag-white">Branding</li>
+        </ul>
+        <ul class="case-meta">
+          <li><span>Роль</span><b>UX/UI и графический дизайнер</b></li>
+          <li><span>Инструменты</span><b>Figma, Miro, Adobe Photoshop, Adobe Illustrator</b></li>
+        </ul>
+      </div>
+      <div class="case-hero-visual">
+        <div class="hero-screen hero-screen-1"><img src="images/CURE/1.png" alt="Экран приложения CURE — 1" decoding="async"></div>
+        <div class="hero-screen hero-screen-2"><img src="images/CURE/9.png" alt="Экран приложения CURE — 2" decoding="async"></div>
+        <div class="hero-app-icon"><img src="images/CURE/icon.png" alt="Иконка приложения CURE"></div>
+        <span class="hs-star hs-star-1" aria-hidden="true">✦</span>
+        <span class="hs-star hs-star-2" aria-hidden="true">✦</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 01 О ПРОЕКТЕ ================= -->
+  <section class="case-section" id="about">
+    <div class="section-head" data-reveal><span class="section-index">01</span><h2>О проекте</h2></div>
+    <img class="case-logo about-logo" src="images/CURE/logo.png" alt="Логотип онлайн-аптеки CURE" data-reveal>
+    <p class="lead-text" data-reveal>Современная аптечная платформа, призванная упростить поиск лекарств по разумным ценам, отслеживание доставки, безопасную оплату и персонализированные профили — с помощью чистого, доступного и интуитивно понятного мобильного интерфейса.</p>
+  </section>
+
+  <!-- ================= 02 ПРОЦЕСС ================= -->
+  <section class="case-section" id="process">
+    <div class="section-head" data-reveal><span class="section-index">02</span><h2>Процесс создания</h2></div>
+
+    <div class="process-steps" role="list" aria-label="Этапы процесса">
+      <span class="step-pill" role="listitem"><span aria-hidden="true">01</span>Анализ</span>
+      <span class="step-pill" role="listitem"><span aria-hidden="true">02</span>Персоны</span>
+      <span class="step-pill" role="listitem"><span aria-hidden="true">03</span>Сценарий</span>
+      <span class="step-pill" role="listitem"><span aria-hidden="true">04</span>Сетка</span>
+      <span class="step-pill" role="listitem"><span aria-hidden="true">05</span>Прототипы</span>
+      <span class="step-pill" role="listitem"><span aria-hidden="true">06</span>UI-стиль</span>
+    </div>
+
+    <!-- Анализ -->
+    <div class="process-block" id="analysis" data-reveal>
+      <h3>Анализ</h3>
+      <p class="process-note">Анализ отзывов в Google Play (103.by, apteka.by, tabletka.by) помог выявить главные проблемы пользователей.</p>
+      <div class="analysis-grid">
+        <div class="pie-chart" role="img" aria-label="Диаграмма отзывов: 45% — цена и выгода, 30% — поиск и навигация, 15% — управление заказом, 10% — другое">
+          <div class="pie-hole">Отзывы<br>Google&nbsp;Play</div>
+        </div>
+        <ul class="pie-legend">
+          <li style="--dot: var(--cure-teal)">
+            <b>45% · Цена и выгода</b>
+            <p>Главный фактор выбора. Пользователи расстраиваются, когда не могут найти, где купить выгоднее.</p>
+          </li>
+          <li style="--dot: var(--cure-coral)">
+            <b>30% · Поиск и навигация</b>
+            <p>Плохой поиск и невозможность сравнить товар заставляют покупателя уйти: нужное лекарство просто не находится.</p>
+          </li>
+          <li style="--dot: var(--cure-ink)">
+            <b>15% · Управление заказом</b>
+            <p>Жалобы на невозможность отменить заказ или посмотреть текущие бронирования в одном месте.</p>
+          </li>
+          <li style="--dot: var(--cure-mint)">
+            <b>10% · Другое</b>
+            <p>Отсутствие тёмной темы и неадаптированный интерфейс на планшетах.</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Персоны -->
+    <div class="process-block" id="personas">
+      <h3 data-reveal>Персоны</h3>
+      <div class="personas-grid">
+        <article class="persona-card" data-reveal>
+          <div class="persona-avatar avatar-lime" aria-hidden="true">Е</div>
+          <div class="persona-body">
+            <h4>Елена, 34 года</h4>
+            <dl>
+              <div><dt>Роль</dt><dd>Менеджер, мама двоих детей.</dd></div>
+              <div><dt>Цель</dt><dd>Быстро находить и заказывать лекарства для семьи в одном месте, не бегая по городу.</dd></div>
+              <div class="row-pain"><dt>Боли</dt><dd>Бесит устаревшая информация о наличии: приезжает, а товара нет. Нельзя отменить бронь, если врач поменял рецепт.</dd></div>
+              <div class="row-need"><dt>Что нужно</dt><dd>Надёжный агрегатор с реальным наличием, сравнением цен и понятным управлением бронями.</dd></div>
+            </dl>
+          </div>
+        </article>
+        <article class="persona-card" data-reveal style="--rd:.12s">
+          <div class="persona-avatar avatar-peach" aria-hidden="true">М</div>
+          <div class="persona-body">
+            <h4>Максим, 21 год</h4>
+            <dl>
+              <div><dt>Роль</dt><dd>Студент.</dd></div>
+              <div><dt>Цель</dt><dd>Найти самые дешёвые аналоги препаратов и не стоять в очередях.</dd></div>
+              <div class="row-pain"><dt>Боли</dt><dd>Ненавидит общаться с фармацевтами. Тратит время на поездки впустую.</dd></div>
+              <div class="row-need"><dt>Что нужно</dt><dd>Удобная карта с ценами в ближайших аптеках и быстрый заказ в пару кликов.</dd></div>
+            </dl>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <!-- Сценарий -->
+    <div class="process-block" id="flow" data-reveal>
+      <h3>Сценарий</h3>
+      <p class="process-note">Фрагмент пользовательского пути — вход и регистрация в приложении.</p>
+      <figure class="artifact artifact-plain">
+        <img src="images/CURE/flow.png" alt="Сценарий входа и регистрации в приложении CURE" loading="lazy" decoding="async">
+      </figure>
+    </div>
+
+    <!-- Сетка -->
+    <div class="process-block" id="grid" data-reveal>
+      <h3>Модульная сетка</h3>
+      <figure class="artifact artifact-plain">
+        <img src="images/CURE/grid.png" alt="Модульная сетка интерфейса CURE" loading="lazy" decoding="async">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ================= 03 ПРОТОТИПЫ ================= -->
+  <section class="marquee-section marquee-light" id="wireframes">
+    <div class="section-inner">
+      <div class="section-head"><span class="section-index">03</span><h2>Прототипы</h2></div>
+      <p class="section-lead">Перед созданием финального дизайна я разработала каркасы. Это позволило сфокусироваться на функциональности и логике, не отвлекаясь на цвета и графику. Каркасы помогли быстро протестировать структуру и убедиться, что интерфейс понятен пользователю.</p>
+      <div class="marquee-toolbar">
+        <p class="marquee-hint"><span aria-hidden="true">✦</span>Наведите на экран — он приблизится, а лента замедлится</p>
+        <button class="gallery-btn" type="button" data-gallery="bw" aria-haspopup="dialog">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+          Смотреть все 12 экранов
+        </button>
+      </div>
+      <div class="v-marquee" id="bw-marquee" aria-label="Лента чёрно-белых прототипов"></div>
+    </div>
+  </section>
+
+  <!-- ================= 04 UI-СТИЛЬ ================= -->
+  <section class="case-section" id="ui">
+    <div class="section-head" data-reveal><span class="section-index">04</span><h2>UI-стиль</h2></div>
+    <p class="section-lead" data-reveal>В основе визуального стиля — забота о здоровье, чистота и доступность. Спокойный зелёный отвечает за доверие, коралловый — за акценты и действия, графит — за текст, мятный — за фон.</p>
+
+    <p class="sub-label" data-reveal><span aria-hidden="true">✦</span>Цвет</p>
+    <ul class="palette" data-reveal>
+      <li>
+        <button class="color-chip" type="button" data-hex="#30B890" style="--chip:#30B890" aria-label="Скопировать HEX #30B890 — Забота">
+          <span class="chip-swatch"></span>
+          <span class="chip-name">Забота</span>
+          <span class="chip-hex">#30B890</span>
+          <span class="chip-hint">Клик — копировать</span>
+        </button>
+      </li>
+      <li>
+        <button class="color-chip" type="button" data-hex="#F57069" style="--chip:#F57069" aria-label="Скопировать HEX #F57069 — Энергия">
+          <span class="chip-swatch"></span>
+          <span class="chip-name">Энергия</span>
+          <span class="chip-hex">#F57069</span>
+          <span class="chip-hint">Клик — копировать</span>
+        </button>
+      </li>
+      <li>
+        <button class="color-chip" type="button" data-hex="#0C1C1B" style="--chip:#0C1C1B" aria-label="Скопировать HEX #0C1C1B — Ясность">
+          <span class="chip-swatch"></span>
+          <span class="chip-name">Ясность</span>
+          <span class="chip-hex">#0C1C1B</span>
+          <span class="chip-hint">Клик — копировать</span>
+        </button>
+      </li>
+      <li>
+        <button class="color-chip" type="button" data-hex="#F1F7F5" style="--chip:#F1F7F5" aria-label="Скопировать HEX #F1F7F5 — Чистота">
+          <span class="chip-swatch"></span>
+          <span class="chip-name">Чистота</span>
+          <span class="chip-hex">#F1F7F5</span>
+          <span class="chip-hint">Клик — копировать</span>
+        </button>
+      </li>
+    </ul>
+
+    <p class="sub-label" data-reveal><span aria-hidden="true">✦</span>Типографика</p>
+    <div class="type-showcase" data-reveal>
+      <div class="alpha-strip" aria-hidden="true">
+        <div class="alpha-track">
+          <span class="alpha-seq">A B C D E F G H I J K L M N O P Q R S T U V W X Y Z&nbsp;<span class="alpha-star">✦</span>&nbsp;</span>
+          <span class="alpha-seq">A B C D E F G H I J K L M N O P Q R S T U V W X Y Z&nbsp;<span class="alpha-star">✦</span>&nbsp;</span>
+          <span class="alpha-seq">A B C D E F G H I J K L M N O P Q R S T U V W X Y Z&nbsp;<span class="alpha-star">✦</span>&nbsp;</span>
+          <span class="alpha-seq">A B C D E F G H I J K L M N O P Q R S T U V W X Y Z&nbsp;<span class="alpha-star">✦</span>&nbsp;</span>
+          <span class="alpha-seq">A B C D E F G H I J K L M N O P Q R S T U V W X Y Z&nbsp;<span class="alpha-star">✦</span>&nbsp;</span>
+          <span class="alpha-seq">A B C D E F G H I J K L M N O P Q R S T U V W X Y Z&nbsp;<span class="alpha-star">✦</span>&nbsp;</span>
+        </div>
+      </div>
+      <div class="font-name-wrap">
+        <p class="font-name">MANROPE</p>
+        <p class="font-note">Основной шрифт приложения — геометричный гротеск с мягкими деталями: уверенно читается даже в мелких кеглях интерфейса.</p>
+      </div>
+      <div class="alpha-strip" aria-hidden="true">
+        <div class="alpha-track reverse">
+          <span class="alpha-seq">А Б В Г Д Е Ё Ж З И Й К Л М Н О П Р С Т У Ф Х Ц Ч Ш Щ Ъ Ы Ь Э Ю Я&nbsp;<span class="alpha-star">✦</span>&nbsp;</span>
+          <span class="alpha-seq">А Б В Г Д Е Ё Ж З И Й К Л М Н О П Р С Т У Ф Х Ц Ч Ш Щ Ъ Ы Ь Э Ю Я&nbsp;<span class="alpha-star">✦</span>&nbsp;</span>
+          <span class="alpha-seq">А Б В Г Д Е Ё Ж З И Й К Л М Н О П Р С Т У Ф Х Ц Ч Ш Щ Ъ Ы Ь Э Ю Я&nbsp;<span class="alpha-star">✦</span>&nbsp;</span>
+          <span class="alpha-seq">А Б В Г Д Е Ё Ж З И Й К Л М Н О П Р С Т У Ф Х Ц Ч Ш Щ Ъ Ы Ь Э Ю Я&nbsp;<span class="alpha-star">✦</span>&nbsp;</span>
+          <span class="alpha-seq">А Б В Г Д Е Ё Ж З И Й К Л М Н О П Р С Т У Ф Х Ц Ч Ш Щ Ъ Ы Ь Э Ю Я&nbsp;<span class="alpha-star">✦</span>&nbsp;</span>
+          <span class="alpha-seq">А Б В Г Д Е Ё Ж З И Й К Л М Н О П Р С Т У Ф Х Ц Ч Ш Щ Ъ Ы Ь Э Ю Я&nbsp;<span class="alpha-star">✦</span>&nbsp;</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 05 РЕЗУЛЬТАТ ================= -->
+  <section class="marquee-section result-section" id="result">
+    <div class="section-inner">
+      <div class="section-head on-dark"><span class="section-index">05</span><h2>Результат</h2></div>
+      <p class="section-lead on-dark">Финальные экраны приложения: чистый интерфейс, понятная навигация и фирменные цвета бренда.</p>
+      <div class="marquee-toolbar">
+        <p class="marquee-hint on-dark"><span aria-hidden="true">✦</span>Наведите на экран — он приблизится, а лента замедлится</p>
+        <button class="gallery-btn on-dark" type="button" data-gallery="color" aria-haspopup="dialog">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+          Смотреть все 16 экранов
+        </button>
+      </div>
+      <div class="v-marquee" id="color-marquee" aria-label="Лента финальных экранов приложения"></div>
+    </div>
+  </section>
+
+  <!-- ================= 06 МАРКЕТИНГ ================= -->
+  <section class="case-section" id="marketing">
+    <div class="section-head" data-reveal><span class="section-index">06</span><h2>Маркетинг и наружная реклама</h2></div>
+    <p class="section-lead" data-reveal>Рекламные материалы: от билбордов до полиграфии на кассе — единый фирменный стиль бренда в офлайне.</p>
+    <div class="marketing-grid">
+      <figure class="mkt mkt-wide" data-reveal>
+        <img src="images/CURE/banner.png" alt="Рекламный билборд CURE" loading="lazy" decoding="async">
+        <figcaption>Баннер</figcaption>
+      </figure>
+      <figure class="mkt mkt-flyer" data-reveal>
+        <img src="images/CURE/flyer.png" alt="Флаер CURE" loading="lazy" decoding="async">
+        <figcaption>Флаер</figcaption>
+      </figure>
+      <div class="mkt-stack">
+        <figure class="mkt" data-reveal style="--rd:.08s">
+          <img src="images/CURE/coupon.png" alt="Купон на скидку CURE" loading="lazy" decoding="async">
+          <figcaption>Купон</figcaption>
+        </figure>
+        <figure class="mkt" data-reveal style="--rd:.16s">
+          <img src="images/CURE/card.png" alt="Визитка CURE" loading="lazy" decoding="async">
+          <figcaption>Визитка</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ФИНАЛ ================= -->
+  <section class="case-final">
+    <h2 data-reveal>Спасибо за внимание ✦</h2>
+    <p data-reveal>Больше проектов — в общем портфолио.</p>
+    <div class="final-buttons" data-reveal>
+      <a class="btn btn-white" href="index.html#cases">← Ко всем кейсам</a>
+      <a class="btn btn-dark" href="index.html#contacts">Связаться со мной ↗</a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= ФУТЕР ================= -->
+<footer class="case-footer">
+  <span>© 2026 Александра Молчан</span>
+  <button class="to-top" id="to-top" type="button">Наверх <span class="to-top-arrow" aria-hidden="true">↑</span></button>
+</footer>
+
+<!-- ================= ГАЛЕРЕЯ ЭКРАНОВ ================= -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lb-title" hidden>
+  <div class="lb-backdrop" data-lb-close></div>
+  <div class="lb-shell">
+    <div class="lb-head">
+      <div class="lb-head-text">
+        <span class="lb-kicker">CURE · Галерея экранов</span>
+        <h3 class="lb-title" id="lb-title">Экраны</h3>
+      </div>
+      <span class="lb-counter" id="lb-counter" aria-live="polite">1–4 / 12</span>
+      <button class="lb-close" id="lb-close" type="button" aria-label="Закрыть галерею">×</button>
+    </div>
+    <div class="lb-main">
+      <button class="lb-arrow" id="lb-prev" type="button" aria-label="Предыдущие четыре экрана">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+      </button>
+      <div class="lb-stage" id="lb-stage"></div>
+      <button class="lb-arrow" id="lb-next" type="button" aria-label="Следующие четыре экрана">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+      </button>
+    </div>
+    <div class="lb-thumbs" id="lb-thumbs" aria-label="Все экраны — нажмите, чтобы показать"></div>
+  </div>
+</div>
+
+<div class="custom-cursor" id="cursor" aria-hidden="true"></div>
+<div class="custom-scrollbar" id="customScrollbar" aria-hidden="true"></div>
+<div class="toast-container" id="toast" role="status" aria-live="polite">
+  <span class="toast-icon" aria-hidden="true">✓</span>
+  <span id="toast-msg">Скопировано!</span>
+  <button class="toast-close" id="toast-close" type="button" aria-label="Закрыть уведомление">×</button>
+</div>
+
+<script src="case-script.js"></script>
+</body>
+</html>
