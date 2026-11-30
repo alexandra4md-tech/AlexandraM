@@ -387,14 +387,14 @@ document.addEventListener('DOMContentLoaded', () => {
     total: 12,
     key: 'bw',
     speed: 54,
-    src: n => `images/CURE/${n}w.png`,
+    src: n => `images/CURE/${n}w.webp`,
     alt: n => `Чёрно-белый прототип экрана ${n}`
   });
   makeMarquee('color-marquee', {
     total: 16,
     key: 'color',
     speed: 48,
-    src: n => `images/CURE/${n}.png`,
+    src: n => `images/CURE/${n}.webp`,
     alt: n => `Финальный экран приложения ${n}`
   });
 
@@ -449,14 +449,14 @@ document.addEventListener('DOMContentLoaded', () => {
       title: 'Прототипы CURE',
       kicker: 'CURE · Галерея экранов',
       total: 12,
-      src: n => `images/CURE/${n}w.png`,
+      src: n => `images/CURE/${n}w.webp`,
       alt: n => `Чёрно-белый прототип экрана ${n}`
     },
     color: {
       title: 'Финальные экраны CURE',
       kicker: 'CURE · Галерея экранов',
       total: 16,
-      src: n => `images/CURE/${n}.png`,
+      src: n => `images/CURE/${n}.webp`,
       alt: n => `Финальный экран приложения ${n}`
     },
     marketing: {
