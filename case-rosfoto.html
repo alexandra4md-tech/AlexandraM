@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>РОСФОТО — редизайн и UX-аудит | Александра Молчан</title>
+<meta name="description" content="Кейс: технический, UX/UI- и accessibility-аудит сайта музейно-выставочного центра РОСФОТО и редизайн — адаптивность, контраст, навигация, фильтры и фирменная палитра.">
+
+     <!-- FAVICON -->
+    <link rel="icon" type="image/svg+xml" href="images/AM.svg">
+    <link rel="apple-touch-icon" href="images/AM.svg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Manrope:wght@400;600;700;800&family=Onest:wght@400;500;600;700;800&family=Tenor+Sans&family=Unbounded:wght@400;600;700&display=swap" rel="stylesheet">
+
+<script>document.documentElement.classList.add('js');</script>
+
+<!-- Базовые стили сайта: курсор, скроллбар, кнопки, типографика — как на главной -->
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="case-rosfoto-styles.css">
+</head>
+
+<body class="case-page">
+
+<a class="skip-link" href="#main">Перейти к содержанию</a>
+<div class="custom-cursor" id="cursor"></div>
+<div class="custom-scrollbar" id="customScrollbar"></div>
+
+<!-- ================= ХЕДЕР (изменён только список пунктов меню) ================= -->
+<header class="case-header">
+  <a href="index.html" class="logo">Александра Молчан</a>
+  <nav class="case-nav" id="case-nav" aria-label="Разделы кейса">
+    <a href="#about">О проекте</a>
+    <a href="#process">Процесс</a>
+    <a href="#ui">UI-Kit</a>
+    <a href="#solution">Решение</a>
+    <a href="#redesign">Редизайн</a>
+  </nav>
+  <button class="case-burger" id="case-burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="case-nav">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<a href="index.html" class="back-home"><span class="back-arrow" aria-hidden="true">←</span> На главную</a>
+
+<main id="main">
+
+  <!-- ================= БЛОК 1 · ИНТРО ================= -->
+  <section class="case-hero">
+    <div class="case-hero-inner">
+      <div class="case-hero-text">
+        <p class="case-tagline">Кейс · UX-аудит &amp; редизайн · Санкт-Петербург</p>
+        <h1 class="case-title">Редизайн сайта <span class="hl">РОСФОТО</span></h1>
+        <p class="case-subtitle">Технический, UX/UI- и accessibility-аудит музейно-выставочного центра фотографии — и новая адаптивная структура, контраст и навигация на основе найденных барьеров.</p>
+        <ul class="case-tags">
+          <li class="case-tag tag-lime">Редизайн</li>
+          <li class="case-tag tag-peach">UX-аудит</li>
+          <li class="case-tag tag-white">Web-сайт</li>
+        </ul>
+        <ul class="case-meta">
+          <li><span>Роль</span><b>UX/UI-дизайнер</b></li>
+          <li><span>Инструменты</span><b>Figma, Adobe Photoshop, WAVE, axe DevTools, эвристики юзабилити Nielsen Norman Group</b></li>
+        </ul>
+      </div>
+
+      <div class="case-hero-visual">
+        <div class="hero-devices">
+          <img class="hero-art" src="images/ROSFOTO/blok 1 img desctop 1.webp" alt="Главная страница сайта РОСФОТО после редизайна — десктопная версия" decoding="async" fetchpriority="high">
+          <img class="hero-art-mobile" src="images/ROSFOTO/blok 1 img mobile 1.webp" alt="Мобильная версия главной страницы РОСФОТО после редизайна" decoding="async">
+        </div>
+        <span class="hs-star hs-star-1" aria-hidden="true">✦</span>
+        <span class="hs-star hs-star-2" aria-hidden="true">✦</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 01 · О ПРОЕКТЕ ================= -->
+  <section class="case-section" id="about">
+    <div class="section-head" data-reveal>
+      <span class="section-index">01</span>
+      <h2>О проекте</h2>
+    </div>
+
+    <img class="about-logo" src="images/ROSFOTO/logo.webp" alt="Логотип музейно-выставочного центра РОСФОТО" decoding="async" data-reveal>
+
+    <p class="lead-text" data-reveal>РОСФОТО — музейно-выставочный центр фотографии и визуальной культуры в Петербурге.</p>
+    <p class="section-lead" data-reveal style="--rd:.06s">Здесь проходят выставки, исследования и образовательные программы; ежегодно около 30 выставок, есть интерактивная экспозиция об истории фотографии.</p>
+  </section>
+
+  <!-- ================= 02 · ПРОЦЕСС + АККОРДЕОН АУДИТА ================= -->
+  <section class="case-section" id="process">
+    <div class="section-head" data-reveal>
+      <span class="section-index">02</span>
+      <h2>Процесс</h2>
+    </div>
+
+    <p class="lead-text" data-reveal>Перед редизайном я провела технический, UX/UI- и accessibility-аудит сайта РОСФОТО, чтобы выявить основные барьеры для пользователей.</p>
+
+    <div class="tools-row" data-reveal>
+      <span class="tools-label">Инструменты исследования</span>
+      <ul class="tools-list">
+        <li class="tool-chip">WAVE</li>
+        <li class="tool-chip">axe DevTools</li>
+        <li class="tool-chip">Эвристики юзабилити Nielsen Norman Group</li>
+      </ul>
+    </div>
+
+    <div class="acc-toolbar" data-reveal>
+      <p class="acc-hint">Три группы проблем. Раскройте любую, чтобы увидеть детали и скриншоты.</p>
+      <button class="acc-all" id="acc-toggle-all" type="button" aria-expanded="false" aria-controls="audit-accordion">Развернуть всё</button>
+    </div>
+
+    <div class="accordion" id="audit-accordion">
+
+      <!-- ---------- 01 ТЕХНИЧЕСКИЕ ПРОБЛЕМЫ ---------- -->
+      <article class="acc-item" style="--acc-accent:var(--accent-lime)" data-reveal>
+        <h3 class="acc-heading">
+          <button class="acc-trigger" id="acc-t1" type="button" aria-expanded="false" aria-controls="acc-p1">
+            <span class="acc-num">01</span>
+            <span class="acc-text">
+              <span class="acc-title">Технические проблемы</span>
+              <span class="acc-summary">Нарушенная адаптивность: при стандартном масштабе вёрстка разрушается, а на мобильных устройствах элементы интерфейса пересекаются.</span>
+            </span>
+            <span class="acc-icon" aria-hidden="true"></span>
+          </button>
+        </h3>
+
+        <div class="acc-panel" id="acc-p1" role="region" aria-labelledby="acc-t1">
+          <div class="acc-panel-inner">
+            <p class="acc-lead">Прежде чем решать вопросы доступности и дизайна, в первую очередь нужно починить сам каркас сайта — адаптивность и масштабирование.</p>
+            <p>По умолчанию сайт открывается при масштабе 67%, а при возврате к стандартным 100% вёрстка разрушается.</p>
+
+            <div class="shot-row shot-row--2">
+              <figure class="zoom">
+                <img src="images/ROSFOTO/d_ver100%.webp" alt="Главная страница РОСФОТО при масштабе 100%: сетка разрушена, элементы наезжают друг на друга" loading="lazy" decoding="async">
+                <figcaption>Десктоп · масштаб 100%</figcaption>
+              </figure>
+              <figure class="zoom">
+                <img src="images/ROSFOTO/d_ver67%.webp" alt="Главная страница РОСФОТО при масштабе 67%: вёрстка собрана, но текст слишком мелкий" loading="lazy" decoding="async">
+                <figcaption>Десктоп · масштаб 67%</figcaption>
+              </figure>
+            </div>
+
+            <h4>Последствия для пользователя</h4>
+            <ul class="fact-list">
+              <li><b>Нарушение читаемости.</b> Приходится напрягать зрение из-за мелкого шрифта.</li>
+              <li><b>Недостижимость целей.</b> Кнопки и интерактивные элементы либо крошечные, либо перекрыты другими элементами — как кнопка, уехавшая вниз.</li>
+            </ul>
+
+            <h4>На мобильных устройствах ситуация усугубляется</h4>
+            <ul class="fact-list">
+              <li>Контент прижат к левому краю.</li>
+              <li>Интерактивные элементы (кнопки, стрелки слайдера) пересекаются.</li>
+              <li>Сетка карточек теряет структуру ещё сильнее.</li>
+            </ul>
+
+            <div class="shot-row shot-row--3">
+              <figure class="zoom">
+                <img src="images/ROSFOTO/1m_ver100%.webp" alt="Мобильная версия РОСФОТО, экран 1: контент прижат к левому краю" loading="lazy" decoding="async">
+                <figcaption>Мобильная · 01</figcaption>
+              </figure>
+              <figure class="zoom">
+                <img src="images/ROSFOTO/2m_ver100%.webp" alt="Мобильная версия РОСФОТО, экран 2: кнопки и стрелки слайдера пересекаются" loading="lazy" decoding="async">
+                <figcaption>Мобильная · 02</figcaption>
+              </figure>
+              <figure class="zoom">
+                <img src="images/ROSFOTO/3m_ver100%.webp" alt="Мобильная версия РОСФОТО, экран 3: сетка карточек теряет структуру" loading="lazy" decoding="async">
+                <figcaption>Мобильная · 03</figcaption>
+              </figure>
+            </div>
+
+            <p class="acc-note"><b>Вывод.</b> Проблема не в конкретном разрешении, а в отсутствии адаптивной архитектуры.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- ---------- 02 ПРОБЛЕМЫ ДОСТУПНОСТИ ---------- -->
+      <article class="acc-item" style="--acc-accent:var(--accent-peach)" data-reveal>
+        <h3 class="acc-heading">
+          <button class="acc-trigger" id="acc-t2" type="button" aria-expanded="false" aria-controls="acc-p2">
+            <span class="acc-num">02</span>
+            <span class="acc-text">
+              <span class="acc-title">Проблемы доступности</span>
+              <span class="acc-summary">Около 60 элементов с недостаточной контрастностью, до 42 ссылок и изображений без текстовых описаний, 6 пустых заголовков.</span>
+            </span>
+            <span class="acc-icon" aria-hidden="true"></span>
+          </button>
+        </h3>
+
+        <div class="acc-panel" id="acc-p2" role="region" aria-labelledby="acc-t2">
+          <div class="acc-panel-inner">
+            <p class="acc-lead">Данные взяты из отчётов WAVE и axe DevTools.</p>
+
+            <div class="shot-row shot-row--2">
+              <figure class="zoom">
+                <img src="images/ROSFOTO/axe_result.webp" alt="Отчёт axe DevTools по сайту РОСФОТО: список нарушений доступности" loading="lazy" decoding="async">
+                <figcaption>Отчёт axe DevTools</figcaption>
+              </figure>
+              <figure class="zoom">
+                <img src="images/ROSFOTO/wawe_result.webp" alt="Отчёт WAVE по сайту РОСФОТО: ошибки контраста, пустые ссылки и заголовки" loading="lazy" decoding="async">
+                <figcaption>Отчёт WAVE</figcaption>
+              </figure>
+            </div>
+
+            <div class="issue-list">
+              <article class="issue">
+                <div class="issue-text">
+                  <h4>Невидимость контента</h4>
+                  <p>В среднем около 60 элементов сливаются с фоном. Меню, кнопки и подписи к фото невозможно прочитать людям со слабым зрением или при ярком свете.</p>
+                </div>
+                <figure class="zoom issue-shot">
+                  <img src="images/ROSFOTO/контраст.webp" alt="Пример недостаточной контрастности: светлые подписи и пункты меню сливаются с фоном" loading="lazy" decoding="async">
+                  <figcaption>Недостаточный контраст</figcaption>
+                </figure>
+              </article>
+
+              <article class="issue">
+                <div class="issue-text">
+                  <h4>Пустые ссылки</h4>
+                  <p>До 42 ссылок и изображений не имеют описания (alt-текста). Скринридер озвучивает пользователю просто «ссылка» или «изображение». Куда ведёт клик, ему неизвестно.</p>
+                </div>
+                <figure class="zoom issue-shot">
+                  <img src="images/ROSFOTO/пустые_ссылки.webp" alt="Список пустых ссылок и изображений без alt-текста в отчёте проверки доступности" loading="lazy" decoding="async">
+                  <figcaption>Ссылки без описания</figcaption>
+                </figure>
+              </article>
+
+              <article class="issue">
+                <div class="issue-text">
+                  <h4>Форма без инструкции</h4>
+                  <p>Важно различать визуальную и техническую доступность. На сайте есть визуальные подписи полей («Ваше имя», «Ваш Email»), но они не связаны с самими полями кодом. Скринридеры игнорируют эти тексты. Человек с нарушениями зрения не понимает, куда вводить данные.</p>
+                </div>
+                <figure class="zoom issue-shot">
+                  <img src="images/ROSFOTO/форма.webp" alt="Форма подписки: визуальные подписи полей не связаны с полями кодом" loading="lazy" decoding="async">
+                  <figcaption>Подписи не связаны с полями</figcaption>
+                </figure>
+              </article>
+
+              <article class="issue">
+                <div class="issue-text">
+                  <h4>Потерянная навигация</h4>
+                  <p>6 пустых заголовков и битые ARIA-меню ломают структуру страницы. Человек с особенностями восприятия теряет ориентацию: где начало раздела, а где конец.</p>
+                </div>
+                <figure class="zoom issue-shot">
+                  <img src="images/ROSFOTO/навигация.webp" alt="Структура заголовков страницы: пустые заголовки и некорректная иерархия" loading="lazy" decoding="async">
+                  <figcaption>Пустые заголовки и ARIA</figcaption>
+                </figure>
+              </article>
+            </div>
+
+            <div class="acc-positive">
+              <h4>Что сделано верно?</h4>
+              <p>Декоративные элементы правильно скрыты от скринридеров (alt=""), язык страницы указан верно. База есть, но она недостаточна для комфортного использования.</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ---------- 03 UX/UI-ПРОБЛЕМЫ ---------- -->
+      <article class="acc-item" style="--acc-accent:var(--text-main)" data-reveal>
+        <h3 class="acc-heading">
+          <button class="acc-trigger" id="acc-t3" type="button" aria-expanded="false" aria-controls="acc-p3">
+            <span class="acc-num">03</span>
+            <span class="acc-text">
+              <span class="acc-title">UX/UI-проблемы</span>
+              <span class="acc-summary">Непоследовательная навигация, отсутствие обратной связи, нарушения визуальной иерархии и неудобные сценарии взаимодействия.</span>
+            </span>
+            <span class="acc-icon" aria-hidden="true"></span>
+          </button>
+        </h3>
+
+        <div class="acc-panel" id="acc-p3" role="region" aria-labelledby="acc-t3">
+          <div class="acc-panel-inner">
+            <p class="acc-lead">Эвристический анализ. В ходе аудита я не ограничилась только главной страницей. Поскольку сайт очень объёмный, я не проходила полный путь пользователя целиком, но выборочно изучила внутренние разделы, чтобы составить общую картину.</p>
+            <p class="acc-note"><b>Важно уточнить:</b> список ниже не исчерпывающий. Если перечислять все найденные проблемы, он получится слишком объёмным.</p>
+
+            <div class="heur-grid">
+              <article class="heur">
+                <span class="heur-badge">Эвристика №1</span>
+                <h4>Информирование о состоянии системы</h4>
+                <p>В разделе «Магазин» кнопка «Версия для слабовидящих» не реагирует на клик. Система не даёт обратной связи, что может помешать слабовидящим пользователям оформить покупку.</p>
+              </article>
+
+              <article class="heur">
+                <span class="heur-badge">Эвристика №3</span>
+                <h4>Свобода действий и контроль</h4>
+                <p>Баннеры переключаются слишком быстро: пользователь может не успеть прочитать текст.</p>
+              </article>
+
+              <article class="heur heur--wide">
+                <span class="heur-badge">Эвристика №4</span>
+                <h4>Единство и стандарты</h4>
+                <ul class="heur-sub">
+                  <li>
+                    <h5>Корзина</h5>
+                    <p>В разделе «Магазин» нет привычной иконки корзины. Она доступна только на странице товара, а счётчик отсутствует даже после добавления нескольких товаров. Пользователь не видит, сколько товаров уже в корзине.</p>
+                  </li>
+                  <li>
+                    <h5>Смешение языков</h5>
+                    <p>В русской версии появляются английские уведомления, а в английской часть текста остаётся на русском. Это затрудняет понимание интерфейса.</p>
+                  </li>
+                  <li>
+                    <h5>Пропавший раздел</h5>
+                    <p>В английской версии сайта из навигации полностью исчезает раздел «МАГАЗИН», что затрудняет переход к покупкам.</p>
+                  </li>
+                  <li>
+                    <h5>Нарушение иерархии</h5>
+                    <p>В карточках мероприятий кнопка «Купить билеты» стоит над названием. Пользователь не понимает, что именно он покупает.</p>
+                  </li>
+                  <li>
+                    <h5>Непоследовательность карточек</h5>
+                    <p>У одной из текущих выставок нет кнопки покупки и информации о билетах. Непонятно, как её посетить и нужно ли платить за вход. Похожая ситуация есть и в блоке событий.</p>
+                  </li>
+                  <li>
+                    <h5>Неверное расположение</h5>
+                    <p>Кнопка «Наверх» расположена в левом нижнем углу. Пользователи привыкли искать её справа.</p>
+                  </li>
+                </ul>
+              </article>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ================= 03 · UI-KIT ================= -->
+  <section class="case-section" id="ui">
+    <div class="section-head" data-reveal>
+      <span class="section-index">03</span>
+      <h2>UI-Kit</h2>
+    </div>
+
+    <p class="section-lead" data-reveal>Палитра и типографика обновлённого сайта РОСФОТО. Кармин отвечает за акценты и действия, индиго — за поддерживающие элементы, графит — за текст, серебро и туман — за границы и фоны.</p>
+
+    <p class="sub-label" data-reveal><span>✦</span>Цвет</p>
+    <ul class="palette" data-reveal>
+      <li>
+        <button class="color-chip" type="button" data-hex="#971120" style="--chip:#971120" aria-label="Кармин, HEX 971120 — скопировать">
+          <span class="chip-swatch"></span>
+          <span class="chip-name">Кармин</span>
+          <span class="chip-role">Акцент и действия</span>
+          <span class="chip-hex">#971120</span>
+          <span class="chip-hint">Клик — копировать</span>
+        </button>
+      </li>
+      <li>
+        <button class="color-chip" type="button" data-hex="#253687" style="--chip:#253687" aria-label="Индиго, HEX 253687 — скопировать">
+          <span class="chip-swatch"></span>
+          <span class="chip-name">Индиго</span>
+          <span class="chip-role">Поддержка</span>
+          <span class="chip-hex">#253687</span>
+          <span class="chip-hint">Клик — копировать</span>
+        </button>
+      </li>
+      <li>
+        <button class="color-chip" type="button" data-hex="#333333" style="--chip:#333333" aria-label="Графит, HEX 333333 — скопировать">
+          <span class="chip-swatch"></span>
+          <span class="chip-name">Графит</span>
+          <span class="chip-role">Текст</span>
+          <span class="chip-hex">#333333</span>
+          <span class="chip-hint">Клик — копировать</span>
+        </button>
+      </li>
+      <li>
+        <button class="color-chip" type="button" data-hex="#CECECE" style="--chip:#CECECE" aria-label="Серебро, HEX CECECE — скопировать">
+          <span class="chip-swatch"></span>
+          <span class="chip-name">Серебро</span>
+          <span class="chip-role">Границы</span>
+          <span class="chip-hex">#CECECE</span>
+          <span class="chip-hint">Клик — копировать</span>
+        </button>
+      </li>
+      <li>
+        <button class="color-chip" type="button" data-hex="#EDEEF1" style="--chip:#EDEEF1" aria-label="Туман, HEX EDEEF1 — скопировать">
+          <span class="chip-swatch"></span>
+          <span class="chip-name">Туман</span>
+          <span class="chip-role">Фоны</span>
+          <span class="chip-hex">#EDEEF1</span>
+          <span class="chip-hint">Клик — копировать</span>
+        </button>
+      </li>
+    </ul>
+
+    <p class="sub-label" data-reveal><span>✦</span>Типографика</p>
+    <div class="type-showcase">
+
+      <!-- TENOR SANS: латиница сверху, кириллица снизу -->
+      <div class="type-block type-display" data-reveal>
+        <div class="alpha-strip" aria-hidden="true">
+          <div class="alpha-track">
+            <span class="alpha-group">A B C D E F G H I J K L M N O P Q R S T U V W X Y Z &nbsp;<span class="alpha-star">✦</span>&nbsp; A B C D E F G H I J K L M N O P Q R S T U V W X Y Z &nbsp;<span class="alpha-star">✦</span>&nbsp; </span>
+            <span class="alpha-group">A B C D E F G H I J K L M N O P Q R S T U V W X Y Z &nbsp;<span class="alpha-star">✦</span>&nbsp; A B C D E F G H I J K L M N O P Q R S T U V W X Y Z &nbsp;<span class="alpha-star">✦</span>&nbsp; </span>
+          </div>
+        </div>
+        <div class="font-name-wrap">
+          <p class="font-role">Заголовки</p>
+          <p class="font-name">Tenor Sans</p>
+          <p class="font-note">Заголовочный шрифт с классическими пропорциями и мягким контрастом штриха. Задаёт музейную, спокойную интонацию и уверенно держит крупные кегли.</p>
+        </div>
+        <div class="alpha-strip" aria-hidden="true">
+          <div class="alpha-track reverse">
+            <span class="alpha-group">А Б В Г Д Е Ё Ж З И Й К Л М Н О П Р С Т У Ф Х Ц Ч Ш Щ Ъ Ы Ь Э Ю Я &nbsp;<span class="alpha-star">✦</span>&nbsp; А Б В Г Д Е Ё Ж З И Й К Л М Н О П Р С Т У Ф Х Ц Ч Ш Щ Ъ Ы Ь Э Ю Я &nbsp;<span class="alpha-star">✦</span>&nbsp; </span>
+            <span class="alpha-group">А Б В Г Д Е Ё Ж З И Й К Л М Н О П Р С Т У Ф Х Ц Ч Ш Щ Ъ Ы Ь Э Ю Я &nbsp;<span class="alpha-star">✦</span>&nbsp; А Б В Г Д Е Ё Ж З И Й К Л М Н О П Р С Т У Ф Х Ц Ч Ш Щ Ъ Ы Ь Э Ю Я &nbsp;<span class="alpha-star">✦</span>&nbsp; </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- IBM PLEX SANS: латиница сверху, кириллица снизу -->
+      <div class="type-block type-text" data-reveal style="--rd:.08s">
+        <div class="alpha-strip" aria-hidden="true">
+          <div class="alpha-track">
+            <span class="alpha-group">A B C D E F G H I J K L M N O P Q R S T U V W X Y Z &nbsp;<span class="alpha-star">✦</span>&nbsp; A B C D E F G H I J K L M N O P Q R S T U V W X Y Z &nbsp;<span class="alpha-star">✦</span>&nbsp; </span>
+            <span class="alpha-group">A B C D E F G H I J K L M N O P Q R S T U V W X Y Z &nbsp;<span class="alpha-star">✦</span>&nbsp; A B C D E F G H I J K L M N O P Q R S T U V W X Y Z &nbsp;<span class="alpha-star">✦</span>&nbsp; </span>
+          </div>
+        </div>
+        <div class="font-name-wrap">
+          <p class="font-role">Основной текст</p>
+          <p class="font-name">IBM Plex Sans</p>
+          <p class="font-note">Нейтральный гротеск с открытыми формами и разборчивыми знаками. Держит длинные описания выставок, подписи к фото и элементы интерфейса в мелком кегле.</p>
+        </div>
+        <div class="alpha-strip" aria-hidden="true">
+          <div class="alpha-track reverse">
+            <span class="alpha-group">А Б В Г Д Е Ё Ж З И Й К Л М Н О П Р С Т У Ф Х Ц Ч Ш Щ Ъ Ы Ь Э Ю Я &nbsp;<span class="alpha-star">✦</span>&nbsp; А Б В Г Д Е Ё Ж З И Й К Л М Н О П Р С Т У Ф Х Ц Ч Ш Щ Ъ Ы Ь Э Ю Я &nbsp;<span class="alpha-star">✦</span>&nbsp; </span>
+            <span class="alpha-group">А Б В Г Д Е Ё Ж З И Й К Л М Н О П Р С Т У Ф Х Ц Ч Ш Щ Ъ Ы Ь Э Ю Я &nbsp;<span class="alpha-star">✦</span>&nbsp; А Б В Г Д Е Ё Ж З И Й К Л М Н О П Р С Т У Ф Х Ц Ч Ш Щ Ъ Ы Ь Э Ю Я &nbsp;<span class="alpha-star">✦</span>&nbsp; </span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= 04 · ДИЗАЙН-РЕШЕНИЕ ================= -->
+  <section class="case-section" id="solution">
+    <div class="section-head" data-reveal>
+      <span class="section-index">04</span>
+      <h2>Дизайн-решение</h2>
+    </div>
+
+    <p class="lead-text" data-reveal>На основе аудита я переработала структуру и адаптивность сайта, улучшила контрастность и читаемость, унифицировала интерфейсные элементы и упростила навигацию.</p>
+    <p class="section-lead" data-reveal>Для быстрого поиска выставок и мероприятий добавила фильтры, а для визуального обновления использовала фирменную палитру РОСФОТО.</p>
+
+    <div class="solution-grid">
+      <article class="goal-card" style="--goal-accent:var(--accent-lime)" data-reveal>
+        <span class="goal-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 20V9"/></svg>
+        </span>
+        <h3>Структура и адаптивность</h3>
+        <p>Пересобрала сетку и брейкпоинты: сайт корректно работает при стандартных 100% и на мобильных экранах.</p>
+      </article>
+
+      <article class="goal-card" style="--goal-accent:var(--accent-peach)" data-reveal>
+        <span class="goal-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17a8.5 8.5 0 0 0 0-17z" fill="currentColor" stroke="none"/></svg>
+        </span>
+        <h3>Контраст и читаемость</h3>
+        <p>Подняла контраст текста, подписей и состояний элементов до значений, которые читаются и при ярком свете.</p>
+      </article>
+
+      <article class="goal-card" style="--goal-accent:var(--accent-lime)" data-reveal style="--rd:.06s">
+        <span class="goal-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="3.75"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5"/></svg>
+        </span>
+        <h3>Единые элементы</h3>
+        <p>Унифицировала кнопки, карточки и формы: одинаковые элементы выглядят и ведут себя одинаково.</p>
+      </article>
+
+      <article class="goal-card" style="--goal-accent:var(--accent-peach)" data-reveal>
+        <span class="goal-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h11M4 18h7"/><circle cx="18.5" cy="17.5" r="2.5"/></svg>
+        </span>
+        <h3>Простая навигация</h3>
+        <p>Собрала понятное меню и корректную иерархию заголовков, вернула потерянные разделы и привычные сценарии.</p>
+      </article>
+
+      <article class="goal-card" style="--goal-accent:var(--accent-lime)" data-reveal style="--rd:.06s">
+        <span class="goal-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18l-7 8.2V20l-4 1.5v-8.3z"/></svg>
+        </span>
+        <h3>Фильтры событий</h3>
+        <p>Добавила фильтры для быстрого поиска выставок и мероприятий вместо длинной неструктурированной ленты.</p>
+      </article>
+
+      <article class="goal-card" style="--goal-accent:var(--accent-peach)" data-reveal style="--rd:.12s">
+        <span class="goal-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="9" cy="9" r="1.2"/><circle cx="15" cy="9.5" r="1.2"/><circle cx="9.5" cy="15" r="1.2"/></svg>
+        </span>
+        <h3>Фирменная палитра</h3>
+        <p>Обновила визуальный язык на палитре РОСФОТО: кармин, индиго, графит и светлые фоны.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= 05 · РЕДИЗАЙН ================= -->
+  <section class="site-section" id="redesign">
+    <div class="section-inner">
+      <div class="section-head on-dark" data-reveal>
+        <span class="section-index">05</span>
+        <h2>Редизайн</h2>
+      </div>
+      <p class="section-lead on-dark" data-reveal>Сначала — сравнение исходной и обновлённой версии, затем — как новый сайт выглядит на десктопе и на мобильных.</p>
+
+      <div class="site-controls">
+        <div class="version-switch" role="tablist" aria-label="Режим просмотра редизайна">
+          <button class="version-btn active" type="button" role="tab" id="tab-compare" data-version="compare" aria-selected="true" aria-controls="panel-compare" tabindex="0">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="15" rx="2"/><path d="M12 4.5v15"/></svg>
+            До / После
+          </button>
+          <button class="version-btn" type="button" role="tab" id="tab-devices" data-version="devices" aria-selected="false" aria-controls="panel-devices" tabindex="-1">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="13" height="10" rx="1.6"/><path d="M5.5 19h6"/><rect x="17" y="8.5" width="5" height="10.5" rx="1.6"/></svg>
+            Десктоп / Мобильная
+          </button>
+        </div>
+      </div>
+
+      <div class="site-panel active" id="panel-compare" role="tabpanel" aria-labelledby="tab-compare" tabindex="0">
+        <figure class="shot shot--wide" style="--i:0">
+          <img src="images/ROSFOTO/before&after.webp" alt="Сравнение главной страницы сайта РОСФОТО до редизайна и после" loading="lazy" decoding="async">
+        </figure>
+        <p class="panel-note">Главная страница: исходная версия и редизайн.</p>
+      </div>
+
+      <div class="site-panel" id="panel-devices" role="tabpanel" aria-labelledby="tab-devices" tabindex="0" hidden>
+        <figure class="shot shot--wide" style="--i:0">
+          <img src="images/ROSFOTO/new desctop&mobile.webp" alt="Обновлённый сайт РОСФОТО: десктопная и мобильная версии" loading="lazy" decoding="async">
+        </figure>
+        <p class="panel-note">Десктопная и мобильная версии обновлённого сайта.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ФИНАЛ ================= -->
+  <section class="case-final">
+    <h2>Спасибо за внимание ✦</h2>
+    <p>Больше проектов — в общем портфолио.</p>
+    <div class="final-buttons">
+      <a class="btn btn-white" href="index.html#cases">← Ко всем кейсам</a>
+      <a class="btn btn-dark" href="index.html#contacts">Связаться со мной ↗</a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= ФУТЕР (без изменений) ================= -->
+<footer class="case-footer">
+  <p class="footer-copy">© 2026 Александра Молчан</p>
+  <button class="to-top" id="to-top" type="button">Наверх <span class="to-top-arrow" aria-hidden="true">↑</span></button>
+</footer>
+
+<div id="toast" role="status" aria-live="polite" aria-atomic="true">
+  <span class="toast-icon" aria-hidden="true">✓</span>
+  <span id="toast-msg">Скопировано!</span>
+  <button class="toast-close" id="toast-close" type="button" aria-label="Закрыть уведомление">×</button>
+</div>
+
+<script src="case-rosfoto-script.js"></script>
+</body>
+</html>
