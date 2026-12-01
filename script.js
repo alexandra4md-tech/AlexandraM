@@ -85,7 +85,7 @@ window.addEventListener('scroll', () => {
     });
 });
 
-// 5. ГАЛЕРЕЯ (ИДЕАЛЬНЫЙ БЕСШОВНЫЙ ЦИКЛ)
+// 5. ГАЛЕРЕЯ (ИДЕАЛЬНЫЙ БЕСШЕВНЫЙ ЦИКЛ)
 const track1 = document.getElementById('track1');
 const track2 = document.getElementById('track2');
 
@@ -98,19 +98,30 @@ let targetSpeed1 = 1, targetSpeed2 = 1;
 let halfWidth1 = 0, halfWidth2 = 0;
 let isInitialized = false;
 
+// ИСПРАВЛЕННАЯ ФУНКЦИЯ РАСЧЕТА ШИРИНЫ (без учета наклона)
 function calculateWidths() {
     const children1 = track1.children;
-    const children2 = track2.children;
-    
     if (children1.length > 1) {
-        const trackRect = track1.getBoundingClientRect();
-        const midRect = children1[children1.length / 2].getBoundingClientRect();
-        halfWidth1 = midRect.left - trackRect.left;
+        let width = 0;
+        const halfCount = Math.floor(children1.length / 2);
+        for (let i = 0; i < halfCount; i++) {
+            width += children1[i].offsetWidth; // Берем точную ширину
+            const style = window.getComputedStyle(children1[i]);
+            width += parseFloat(style.marginRight) || 0; // Добавляем отступы
+        }
+        halfWidth1 = width;
     }
+
+    const children2 = track2.children;
     if (children2.length > 1) {
-        const trackRect = track2.getBoundingClientRect();
-        const midRect = children2[children2.length / 2].getBoundingClientRect();
-        halfWidth2 = midRect.left - trackRect.left;
+        let width = 0;
+        const halfCount = Math.floor(children2.length / 2);
+        for (let i = 0; i < halfCount; i++) {
+            width += children2[i].offsetWidth;
+            const style = window.getComputedStyle(children2[i]);
+            width += parseFloat(style.marginRight) || 0;
+        }
+        halfWidth2 = width;
     }
     
     if (!isInitialized && halfWidth2 > 0) {
