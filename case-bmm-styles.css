@@ -1,6 +1,7 @@
 /* =========================================================
    СТИЛИ КЕЙСА BRIGHT MINDS MONTESSORI
-========================================================= */
+   ========================================================= */
+
 :root {
   --bmm-green:       #5D8748;
   --bmm-yellow:      #F4BD3F;
@@ -12,11 +13,14 @@
   --bmm-orange-ink:  #B4551C;
   --header-h: 66px;
 }
+
 html { scroll-behavior: smooth; }
 html.lb-open { overflow: hidden; }
+
 .case-section, .site-section, .case-final {
   scroll-margin-top: calc(var(--header-h) + 78px);
 }
+
 @media (hover: hover) and (pointer: fine) {
   html.js * { cursor: none !important; }
 }
@@ -24,6 +28,7 @@ html.lb-open { overflow: hidden; }
   .custom-cursor { display: none !important; }
   html.js * { cursor: auto !important; }
 }
+
 a:focus-visible, button:focus-visible {
   outline: 3px solid var(--text-main);
   outline-offset: 3px;
@@ -32,6 +37,7 @@ a:focus-visible, button:focus-visible {
 .site-section a:focus-visible, .site-section button:focus-visible,
 .lightbox a:focus-visible, .lightbox button:focus-visible,
 .case-footer .to-top:focus-visible { outline-color: var(--accent-lime); }
+
 .skip-link {
   position: fixed; top: -60px; left: 16px; z-index: 200;
   background: var(--accent-lime); color: var(--text-main);
@@ -41,6 +47,7 @@ a:focus-visible, button:focus-visible {
   transition: top .25s ease;
 }
 .skip-link:focus-visible { top: 14px; }
+
 .case-page { background-color: var(--white); color: var(--text-main); }
 
 /* Никакого принудительного «pixelated» из глобальных стилей */
@@ -49,7 +56,7 @@ a:focus-visible, button:focus-visible {
 
 /* =========================================================
    ХЕДЕР
-========================================================= */
+   ========================================================= */
 .case-header {
   display: flex;
   justify-content: space-between;
@@ -90,6 +97,7 @@ a:focus-visible, button:focus-visible {
 }
 .case-nav a:hover, .case-nav a.active { color: var(--text-main); }
 .case-nav a.active::after { transform: scaleX(1); }
+
 .case-burger {
   display: none;
   flex-direction: column;
@@ -112,6 +120,7 @@ a:focus-visible, button:focus-visible {
 .case-burger.active span:nth-child(1) { transform: translateY(9px) rotate(45deg); }
 .case-burger.active span:nth-child(2) { opacity: 0; }
 .case-burger.active span:nth-child(3) { transform: translateY(-9px) rotate(-45deg); }
+
 @media (min-width: 769px) and (max-width: 1024px) {
   .case-nav { gap: 20px; }
 }
@@ -141,7 +150,7 @@ a:focus-visible, button:focus-visible {
 
 /* =========================================================
    КНОПКА «НА ГЛАВНУЮ» — стекло как у хедера
-========================================================= */
+   ========================================================= */
 .back-home {
   position: fixed;
   top: calc(var(--header-h) + 12px);
@@ -170,7 +179,7 @@ a:focus-visible, button:focus-visible {
 
 /* =========================================================
    ИНТРО
-========================================================= */
+   ========================================================= */
 .case-hero {
   position: relative;
   overflow: hidden;
@@ -198,6 +207,7 @@ a:focus-visible, button:focus-visible {
   grid-template-columns: 1.05fr .95fr;
   gap: 40px; align-items: center;
 }
+
 /* ЛОГОТИП: крупный, без полей и без апскейла */
 .about-logo {
   display: block;
@@ -207,6 +217,7 @@ a:focus-visible, button:focus-visible {
   max-height: 124px;
   margin: 6px 0 34px;
 }
+
 .case-tagline {
   font-size: 13px; font-weight: 700; letter-spacing: 1px;
   text-transform: uppercase;
@@ -245,6 +256,7 @@ a:focus-visible, button:focus-visible {
 .tag-lime  { background: var(--accent-lime); color: var(--text-main); }
 .tag-peach { background: var(--accent-peach); color: var(--text-main); }
 .tag-white { background: var(--white); color: var(--text-main); border: 1px solid rgba(17,19,18,.1); }
+
 .case-meta { display: flex; gap: 34px; flex-wrap: wrap; list-style: none; }
 .case-meta li { display: flex; flex-direction: column; gap: 5px; max-width: 340px; }
 .case-meta span {
@@ -253,6 +265,7 @@ a:focus-visible, button:focus-visible {
   color: var(--text-muted);
 }
 .case-meta b { font-size: 15px; font-weight: 600; line-height: 1.45; }
+
 .case-hero-visual {
   position: relative;
   height: 560px;
@@ -280,7 +293,7 @@ a:focus-visible, button:focus-visible {
 
 /* =========================================================
    ОБЩИЕ СЕКЦИИ
-========================================================= */
+   ========================================================= */
 .case-section { padding: 100px 5%; max-width: 1400px; margin: 0 auto; position: relative; z-index: 2; }
 .section-head { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin-bottom: 42px; }
 .section-index {
@@ -293,9 +306,11 @@ a:focus-visible, button:focus-visible {
 .section-head h2 { font-size: clamp(30px, 4vw, 44px); }
 .section-head.on-dark h2 { color: var(--white); }
 .section-head.on-dark .section-index { border-color: rgba(255,255,255,.45); color: var(--white); }
+
 .lead-text { font-size: 24px; font-weight: 500; max-width: 900px; color: var(--text-main); margin-top: 6px; }
 .section-lead { font-size: 18px; color: var(--text-muted); max-width: 820px; margin-bottom: 26px; margin-top: 6px; }
 .section-lead.on-dark { color: #B9BEB8; }
+
 .sub-label {
   font-size: 13px; font-weight: 700;
   text-transform: uppercase; letter-spacing: 2px;
@@ -303,6 +318,7 @@ a:focus-visible, button:focus-visible {
   margin: 56px 0 20px;
 }
 .sub-label span { color: var(--bmm-orange); margin-right: 6px; }
+
 /* Фото-артефакты */
 .artifact { margin: 0; }
 .artifact img {
@@ -314,7 +330,7 @@ a:focus-visible, button:focus-visible {
 
 /* =========================================================
    ЗАДАЧА И ЦЕЛЬ
-========================================================= */
+   ========================================================= */
 .goals-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
 .goal-card {
   position: relative;
@@ -346,7 +362,7 @@ a:focus-visible, button:focus-visible {
 
 /* =========================================================
    АУДИТОРИЯ
-========================================================= */
+   ========================================================= */
 .audience-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
 .persona-card {
   display: flex; gap: 20px;
@@ -399,7 +415,8 @@ a:focus-visible, button:focus-visible {
 /* =========================================================
    САЙТ ШКОЛЫ: ДЕСКТОП / МОБИЛЬНАЯ ВЕРСИЯ
    Экраны сайта — только просмотр, без галереи.
-========================================================= */
+   Фото без подложки, подпись вынесена под кадр.
+   ========================================================= */
 .site-section {
   background: var(--text-main);
   padding: 100px 0;
@@ -453,40 +470,48 @@ a:focus-visible, button:focus-visible {
   background: rgba(255,255,255,.12);
 }
 .version-btn.active .v-count { background: rgba(17,19,18,.12); }
+
 .site-panel[hidden] { display: none; }
 .shots-grid { display: grid; align-items: start; }
 .shots-desktop { grid-template-columns: repeat(2, 1fr); gap: 24px; }
 .shots-mobile  { grid-template-columns: repeat(4, 1fr); gap: 20px; }
+
 .shot {
   position: relative;
-  display: block; width: 100%;
+  display: flex; flex-direction: column; align-items: flex-start;
+  width: 100%;
   margin: 0;
-  border-radius: 20px;
-  overflow: hidden;
-  background: var(--white);
-  border: 1px solid rgba(255,255,255,.08);
-  box-shadow: 0 18px 40px rgba(0,0,0,.4);
-  transition: transform .45s cubic-bezier(.22,.9,.32,1), box-shadow .45s ease;
+  border-radius: 0;
+  overflow: visible;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  transition: transform .45s cubic-bezier(.22,.9,.32,1);
 }
 .shot img {
   width: 100%; height: auto;
   display: block;
+  background: transparent;
+  border-radius: 0;
   transition: transform .5s cubic-bezier(.22,.9,.32,1);
 }
-.shot:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 26px 56px rgba(0,0,0,.55);
-}
+.shot:hover { transform: translateY(-4px); }
 .shot:hover img { transform: scale(1.03); }
+
 .shot-cap {
-  position: absolute; left: 14px; bottom: 14px;
+  position: static;
+  display: block;
+  margin: 14px 0 0;
+  max-width: 100%;
   background: rgba(255,255,255,.94);
   color: var(--text-main);
   padding: 7px 16px; border-radius: 100px;
   font-size: 12px; font-weight: 700;
-  box-shadow: 0 8px 20px rgba(0,0,0,.3);
+  box-shadow: 0 3px 10px rgba(0,0,0,.25);
   pointer-events: none;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
+
 #site.shots-ready .site-panel.active .shot {
   animation: shotIn .55s cubic-bezier(.22,.9,.32,1) both;
   animation-delay: calc(var(--i) * 70ms);
@@ -498,7 +523,7 @@ a:focus-visible, button:focus-visible {
 
 /* =========================================================
    UI-KIT: ПАЛИТРА
-========================================================= */
+   ========================================================= */
 .palette { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .color-chip {
   width: 100%;
@@ -547,7 +572,7 @@ a:focus-visible, button:focus-visible {
 
 /* =========================================================
    UI-KIT: ТИПОГРАФИКА — MONTSERRAT
-========================================================= */
+   ========================================================= */
 .type-showcase { display: flex; flex-direction: column; gap: 18px; }
 .alpha-strip {
   background: var(--text-main);
@@ -597,7 +622,7 @@ a:focus-visible, button:focus-visible {
 /* =========================================================
    АЙДЕНТИКА И ПОЛИГРАФИЯ
    Без обрезки картинок + клик открывает галерею
-========================================================= */
+   ========================================================= */
 .marketing-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
 .mkt {
   margin: 0;
@@ -624,6 +649,7 @@ a:focus-visible, button:focus-visible {
   font-size: 13px; font-weight: 700;
   box-shadow: 0 8px 20px rgba(17,19,18,.14);
 }
+
 /* Индикатор «открыть» — в стиле подписей-пилюль */
 .mkt::after {
   content: '⤢';
@@ -650,21 +676,24 @@ a:focus-visible, button:focus-visible {
 @media (hover: none), (pointer: coarse) {
   .mkt::after { opacity: 1; transform: none; }
 }
+
 .mkt-wide { grid-column: span 2; }
 .mkt-wide img { max-height: 520px; object-fit: contain; }
 .mkt-half { aspect-ratio: 4 / 3; padding: 22px; }
 .mkt-half img { width: 100%; height: 100%; object-fit: contain; }
-/* Конверты и анкета: всегда рядом, одинакового размера */
+
+/* Конверты и анкета: длинные кадры во всю ширину — фото крупнее */
 .mkt-pair {
   grid-column: span 2;
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr;
   gap: 24px;
 }
+.mkt-pair .mkt-half { aspect-ratio: 16 / 9; }
 
 /* =========================================================
    ФИНАЛ И ФУТЕР
-========================================================= */
+   ========================================================= */
 .case-final { background: var(--accent-lime); text-align: center; padding: 100px 5%; position: relative; z-index: 2; }
 .case-final h2 { font-size: clamp(32px, 4.5vw, 48px); margin-bottom: 16px; }
 .case-final p { font-size: 18px; margin-bottom: 36px; }
@@ -673,6 +702,7 @@ a:focus-visible, button:focus-visible {
 .btn-white:hover { box-shadow: 0 10px 20px rgba(17,19,18,.15); }
 .btn-dark { background: var(--text-main); color: var(--white); }
 .btn-dark:hover { box-shadow: 0 10px 20px rgba(17,19,18,.25); }
+
 .case-footer {
   background: var(--text-main);
   color: #9CA3AF;
@@ -695,7 +725,7 @@ a:focus-visible, button:focus-visible {
 
 /* =========================================================
    КАСТОМНЫЙ СКРОЛЛБАР
-========================================================= */
+   ========================================================= */
 #customScrollbar {
   touch-action: none;
   user-select: none;
@@ -713,7 +743,7 @@ html.lb-open #customScrollbar { opacity: 0; pointer-events: none; }
    ГАЛЕРЕЯ АЙДЕНТИКИ (ЛАЙТБОКС)
    Подложка — графитово-чёрная, акценты — лайм.
    Рамка кадра повторяет размер фотографии.
-========================================================= */
+   ========================================================= */
 .lightbox {
   position: fixed; inset: 0; z-index: 400;
   display: flex; align-items: center; justify-content: center;
@@ -806,6 +836,7 @@ html.lb-open #customScrollbar { opacity: 0; pointer-events: none; }
   align-items: center; justify-content: center;
   transition: transform .3s;
 }
+
 /* РАЗМЕР РАМКИ = РАЗМЕР ФОТО */
 .lb-slot img {
   display: block;
@@ -823,6 +854,7 @@ html.lb-open #customScrollbar { opacity: 0; pointer-events: none; }
   box-shadow: 0 0 0 3px var(--accent-lime), 0 24px 60px rgba(0,0,0,.6);
   animation: lbPop .4s cubic-bezier(.175,.885,.32,1.275);
 }
+
 /* Подпись вне потока: ширина рамки = ширина фото */
 .lb-slot-num {
   position: absolute;
@@ -902,7 +934,7 @@ html.lb-open #customScrollbar { opacity: 0; pointer-events: none; }
 
 /* =========================================================
    TOAST «СКОПИРОВАНО»
-========================================================= */
+   ========================================================= */
 #toast {
   position: fixed;
   left: 50%;
@@ -961,7 +993,7 @@ html.lb-open #customScrollbar { opacity: 0; pointer-events: none; }
 
 /* =========================================================
    REVEAL
-========================================================= */
+   ========================================================= */
 html.js [data-reveal] {
   opacity: 0;
   transform: translateY(28px);
@@ -972,7 +1004,7 @@ html.js [data-reveal].in-view { opacity: 1; transform: none; }
 
 /* =========================================================
    АДАПТИВ
-========================================================= */
+   ========================================================= */
 @media (max-width: 1024px) {
   .case-hero { padding-top: calc(var(--header-h) + 76px); }
   .case-hero-inner { grid-template-columns: 1fr; }
@@ -983,6 +1015,7 @@ html.js [data-reveal].in-view { opacity: 1; transform: none; }
   .mkt-wide { grid-column: span 1; }
   .mkt-pair { grid-column: span 1; }
 }
+
 @media (max-width: 900px) {
   .lb-slot img { max-height: min(52vh, 460px); }
   .lb-stage { padding-top: 22px; }
@@ -990,6 +1023,7 @@ html.js [data-reveal].in-view { opacity: 1; transform: none; }
   .lb-main { gap: 10px; }
   .lb-thumb { width: 76px; height: 54px; }
 }
+
 @media (max-width: 768px) {
   .case-hero { padding-top: calc(var(--header-h) + 70px); padding-bottom: 60px; }
   .case-hero-visual { height: auto; max-width: 520px; }
@@ -997,27 +1031,38 @@ html.js [data-reveal].in-view { opacity: 1; transform: none; }
   .case-hero::before { width: 460px; height: 460px; top: -70px; right: -60px; }
   .case-hero::after  { width: 400px; height: 400px; bottom: -30px; left: -70px; }
   .back-home { font-size: 13px; padding: 8px 14px; top: calc(var(--header-h) + 10px); }
+
   .case-section { padding: 80px 5%; }
   .site-section { padding: 80px 0; }
   .section-head { margin-bottom: 28px; gap: 12px; }
   .lead-text { font-size: 20px; margin-top: 2px; }
   .section-lead { font-size: 16px; margin-top: 2px; }
   .sub-label { margin: 44px 0 16px; }
+
   /* ЛОГОТИП: крупнее и на мобильном */
   .about-logo { max-width: min(100%, 440px); max-height: 104px; margin-bottom: 28px; }
+
   .goals-grid { grid-template-columns: 1fr; }
   .persona-card { flex-direction: column; }
   .case-meta { gap: 22px; }
+
   .site-controls { flex-direction: column; align-items: stretch; }
   .version-switch { width: 100%; }
   .version-btn { flex: 1; justify-content: center; padding: 12px 14px; font-size: 14px; }
   .shots-grid { gap: 16px; }
   .shots-mobile { grid-template-columns: repeat(2, 1fr); gap: 14px; }
-  .shot { border-radius: 14px; }
-  .shot-cap { font-size: 11px; padding: 6px 12px; left: 10px; bottom: 10px; }
+  .shot { border-radius: 0; }
+  .shot-cap {
+    font-size: 11px; padding: 6px 12px;
+    margin-top: 10px;
+    white-space: normal; border-radius: 16px; line-height: 1.35;
+  }
+
   /* АЙДЕНТИКА */
   .mkt::after { width: 30px; height: 30px; top: 12px; right: 12px; font-size: 13px; }
   .mkt figcaption { left: 12px; bottom: 12px; padding: 7px 14px; font-size: 12px; }
+  .mkt-pair .mkt-half { aspect-ratio: 4 / 3; }
+
   /* ГАЛЕРЕЯ */
   .lb-shell { gap: 12px; }
   .lb-stage { padding-top: 20px; }
@@ -1027,9 +1072,11 @@ html.js [data-reveal].in-view { opacity: 1; transform: none; }
   .lb-thumb { width: 70px; height: 50px; }
   #toast { bottom: 20px; font-size: 13px; padding: 12px 16px; gap: 10px; }
 }
+
 @media (max-width: 640px) {
   .shots-desktop { grid-template-columns: 1fr; }
 }
+
 @media (max-width: 560px) {
   .alpha-track { font-size: 13px; letter-spacing: 3px; }
   .font-name-wrap { padding: 30px 12px; }
@@ -1051,7 +1098,7 @@ html.js [data-reveal].in-view { opacity: 1; transform: none; }
 
 /* =========================================================
    REDUCED MOTION
-========================================================= */
+   ========================================================= */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .alpha-track, .hero-art, .hs-star-1, .hs-star-2 { animation: none !important; }
