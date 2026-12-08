@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Говорит КОТ | Александра Молчан</title>
+    
+    <!-- Фавикон оставлен как есть -->
+    <link rel="icon" type="image/png" href="favicon.png">
+    <script>document.documentElement.classList.add('js');</script>
+    
+    <!-- Шрифты -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700&family=Playpen+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="case-catbook-styles.css">
+</head>
+<body class="case-page">
+
+    <!-- Кастомный курсор (оставлен без изменений) -->
+    <div id="cursor" class="custom-cursor"></div>
+
+    <!-- Ссылка для доступности -->
+    <a href="#main" class="skip-link">Перейти к содержанию</a>
+
+    <!-- ХЕДЕР (структура и эффекты как в CURE) -->
+    <header class="case-header">
+        <a href="index.html" class="logo">Александра Молчан</a>
+        <nav class="case-nav" id="case-nav" aria-label="Навигация по кейсу">
+            <a href="#about">О проекте</a>
+            <a href="#style">Стиль</a>
+            <a href="#layout">Верстка</a>
+            <a href="#spreads">Развороты</a>
+            <a href="#illustrations">Иллюстрации</a>
+        </nav>
+        <button class="case-burger" id="case-burger" aria-expanded="false" aria-controls="case-nav" aria-label="Открыть меню">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <!-- Кнопка На главную (стиль сохранен) -->
+    <a href="index.html" class="back-home">
+        <span class="back-arrow">←</span> На главную
+    </a>
+
+    <main id="main">
+        
+        <!-- ИНТРО -->
+        <section class="case-hero" id="hero">
+            <div class="case-hero-inner">
+                <div class="case-hero-text">
+                    <div class="case-tagline">Кейс · Book Design & Illustration · Минск</div>
+                    <h1 class="case-title">Детская книга <br><span class="hl">«Говорит КОТ»</span></h1>
+                    <p class="case-subtitle">Сборник детских стихов о коте Ричарде от независимого автора Милы Кирсеевой. Разработка визуального концепта, иллюстраций и верстки.</p>
+                    
+                    <ul class="case-tags">
+                        <li class="case-tag tag-lime">Book Design</li>
+                        <li class="case-tag tag-peach">Illustration</li>
+                        <li class="case-tag tag-white">Layout</li>
+                    </ul>
+
+                    <ul class="case-meta">
+                        <li>
+                            <span>Роль</span>
+                            <b>Графический дизайнер, Иллюстратор</b>
+                        </li>
+                        <li>
+                            <span>Инструменты</span>
+                            <b>Adobe Photoshop, Adobe InDesign</b>
+                        </li>
+                    </ul>
+                </div>
+                <div class="case-hero-visual">
+                    <!-- Фото обложки/персонажа -->
+                    <img src="images/catbooook/cat2.webp" alt="Обложка книги Говорит КОТ" class="hero-art">
+                    <span class="hs-star hs-star-1">✦</span>
+                    <span class="hs-star hs-star-2">✦</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 01 О ПРОЕКТЕ -->
+        <section class="case-section" id="about">
+            <div class="section-head">
+                <span class="section-index">01</span>
+                <h2>О проекте</h2>
+            </div>
+            <p class="lead-text">«Говорит КОТ» — это сборник детских стихов о коте Ричарде от независимого автора Милы Кирсеевой. В рамках проекта я разработала визуальный концепт, создала серию иллюстраций и выполнила верстку книги. Главная задача — придумать обаятельного персонажа и гармонично вписать иллюстрации в поэтический текст, чтобы книга была интересна и понятна детям.</p>
+        </section>
+
+        <!-- 02 СТИЛЬ -->
+        <section class="case-section" id="style">
+            <div class="section-head">
+                <span class="section-index">02</span>
+                <h2>Визуальный стиль</h2>
+            </div>
+            <p class="section-lead">В основе визуального стиля — яркие, теплые цвета, крупные формы и легкая текстура. Черный кот с выразительной мимикой стал связующим звеном для всех стихотворений. Я старалась передать его живой характер через динамичные позы и детали.</p>
+
+            <div class="sub-label"><span>✦</span> Цветовая палитра</div>
+            <ul class="palette grid-palette">
+                <!-- Группа 1: Темные -->
+                <li><button class="color-chip" data-hex="#0C0B10" style="--chip: #0C0B10;"><div class="chip-swatch"></div><span class="chip-hex">#0C0B10</span></button></li>
+                <li><button class="color-chip" data-hex="#383849" style="--chip: #383849;"><div class="chip-swatch"></div><span class="chip-hex">#383849</span></button></li>
+                <li><button class="color-chip" data-hex="#003E67" style="--chip: #003E67;"><div class="chip-swatch"></div><span class="chip-hex">#003E67</span></button></li>
+                <li><button class="color-chip" data-hex="#2B1C55" style="--chip: #2B1C55;"><div class="chip-swatch"></div><span class="chip-hex">#2B1C55</span></button></li>
+                
+                <!-- Группа 2: Холодные / Зеленые -->
+                <li><button class="color-chip" data-hex="#35825C" style="--chip: #35825C;"><div class="chip-swatch"></div><span class="chip-hex">#35825C</span></button></li>
+                <li><button class="color-chip" data-hex="#388034" style="--chip: #388034;"><div class="chip-swatch"></div><span class="chip-hex">#388034</span></button></li>
+                <li><button class="color-chip" data-hex="#7AAE2E" style="--chip: #7AAE2E;"><div class="chip-swatch"></div><span class="chip-hex">#7AAE2E</span></button></li>
+                <li><button class="color-chip" data-hex="#57C8D1" style="--chip: #57C8D1;"><div class="chip-swatch"></div><span class="chip-hex">#57C8D1</span></button></li>
+
+                <!-- Группа 3: Теплые -->
+                <li><button class="color-chip" data-hex="#E45101" style="--chip: #E45101;"><div class="chip-swatch"></div><span class="chip-hex">#E45101</span></button></li>
+                <li><button class="color-chip" data-hex="#F15A01" style="--chip: #F15A01;"><div class="chip-swatch"></div><span class="chip-hex">#F15A01</span></button></li>
+                <li><button class="color-chip" data-hex="#F9C701" style="--chip: #F9C701;"><div class="chip-swatch"></div><span class="chip-hex">#F9C701</span></button></li>
+                <li><button class="color-chip" data-hex="#F4D0C1" style="--chip: #F4D0C1;"><div class="chip-swatch"></div><span class="chip-hex">#F4D0C1</span></button></li>
+            </ul>
+
+            <div class="sub-label"><span>✦</span> Типографика</div>
+            <div class="type-showcase">
+                <div class="alpha-strip">
+                    <div class="alpha-track" style="font-family: 'Playpen Sans', cursive;">
+                        A B C D E F G H I J K L M N O P Q R S T U V W X Y Z ✦ 
+                        A B C D E F G H I J K L M N O P Q R S T U V W X Y Z ✦
+                    </div>
+                </div>
+                <div class="font-name-wrap">
+                    <div class="font-name" style="font-family: 'Playpen Sans', cursive;">PLAYPEN SANS</div>
+                    <p class="font-note">Основной шрифт книги. Выбран за округлую форму и «дружелюбный» характер, идеально подходящий для детского восприятия.</p>
+                </div>
+                <div class="alpha-strip">
+                    <div class="alpha-track reverse" style="font-family: 'Playpen Sans', cursive;">
+                        А Б В Г Д Е Ё Ж З И Й К Л М Н О П Р С Т У Ф Х Ц Ч Ш Щ Ъ Ы Ь Э Ю Я ✦
+                        А Б В Г Д Е Ё Ж З И Й К Л М Н О П Р С Т У Ф Х Ц Ч Ш Щ Ъ Ы Ь Э Ю Я ✦
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 03 ВЕРСТКА (Текст) -->
+        <section class="case-section" id="layout">
+            <div class="section-head">
+                <span class="section-index">03</span>
+                <h2>Верстка книги</h2>
+            </div>
+            <p class="lead-text">При верстке книги я уделила особое внимание читаемости. Текст набран крупным, дружелюбным шрифтом, разбит на короткие строки для удобства чтения детьми. Иллюстрации не перегружают страницы, оставляя достаточно "воздуха" (белого пространства) и не отвлекая от стихов. Соблюдены все поля для печати.</p>
+        </section>
+
+        <!-- 04 РАЗВОРОТЫ (Бесконечная горизонтальная лента) -->
+        <section class="marquee-section" id="spreads">
+            <div class="section-inner">
+                <div class="section-head">
+                    <span class="section-index">04</span>
+                    <h2>Обложка и развороты</h2>
+                </div>
+            </div>
+            <div class="h-marquee-container">
+                <div class="h-marquee-track" id="book-spreads-marquee">
+                    <img src="images/catbooook/1obl.webp" alt="Обложка книги">
+                    <img src="images/catbooook/str1.webp" alt="Разворот 1">
+                    <img src="images/catbooook/str2.webp" alt="Разворот 2">
+                </div>
+            </div>
+        </section>
+
+        <!-- 05 ИЛЛЮСТРАЦИИ (Вертикальные ленты как в CURE) -->
+        <section class="marquee-section" id="illustrations">
+            <div class="section-inner">
+                <div class="section-head">
+                    <span class="section-index">05</span>
+                    <h2>Иллюстрации к книге</h2>
+                </div>
+                <p class="section-lead">Нажмите на любую иллюстрацию, чтобы открыть галерею.</p>
+                
+                <div class="marquee-toolbar">
+                    <p class="marquee-hint"><span aria-hidden="true">✦</span>Наведите на экран — он приблизится, а лента замедлится</p>
+                    <button class="gallery-btn" type="button" data-gallery="illustrations" aria-haspopup="dialog">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                        Смотреть все 16 иллюстраций
+                    </button>
+                </div>
+            </div>
+            
+            <div class="v-marquee" id="illustrations-marquee"></div>
+        </section>
+
+        <!-- ФИНАЛ -->
+        <section class="case-final">
+            <h2>Спасибо за внимание ✦</h2>
+            <p>Больше проектов — в общем портфолио.</p>
+            <div class="final-buttons">
+                <a href="index.html#cases" class="btn btn-white">Ко всем кейсам</a>
+                <a href="index.html#contacts" class="btn btn-dark">Связаться со мной ↗</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Футер (структура сохранена) -->
+    <footer class="case-footer">
+        <span>© 2026 Александра Молчан</span>
+        <button class="to-top" id="to-top">
+            Наверх <span class="to-top-arrow">↑</span>
+        </button>
+    </footer>
+
+    <!-- Кастомный скроллбар (ВОЗВРАЩЕН КЛАСС!) -->
+    <div class="custom-scrollbar" id="customScrollbar"></div>
+
+    <!-- Toast уведомления (структура сохранена) -->
+    <div id="toast" role="alert" aria-live="assertive">
+        <div class="toast-icon">✓</div>
+        <span id="toast-msg">Скопировано!</span>
+        <button class="toast-close" id="toast-close" aria-label="Закрыть уведомление">×</button>
+    </div>
+
+    <!-- Лайтбокс (как в CURE) -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lb-title" hidden>
+        <div class="lb-backdrop" data-lb-close></div>
+        <div class="lb-shell">
+            <div class="lb-head">
+                <div class="lb-head-text">
+                    <span class="lb-kicker">Говорит КОТ · Галерея</span>
+                    <h3 class="lb-title" id="lb-title">Иллюстрации</h3>
+                </div>
+                <span class="lb-counter" id="lb-counter" aria-live="polite">1–4 / 16</span>
+                <button class="lb-close" id="lb-close" type="button" aria-label="Закрыть галерею">×</button>
+            </div>
+            <div class="lb-main">
+                <button class="lb-arrow" id="lb-prev" type="button" aria-label="Предыдущие">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+                </button>
+                <div class="lb-stage" id="lb-stage"></div>
+                <button class="lb-arrow" id="lb-next" type="button" aria-label="Следующие">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+                </button>
+            </div>
+            <div class="lb-thumbs" id="lb-thumbs"></div>
+        </div>
+    </div>
+
+    <script src="case-catbook-script.js"></script>
+</body>
+</html>
