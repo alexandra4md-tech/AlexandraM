@@ -20,7 +20,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--text-main); out
 .case-page { background-color: var(--white); color: var(--text-main); }
 
 /* =========================================================
-ХЕДЕР (как в CURE)
+ХЕДЕР (КАК В CURE)
 ========================================================= */
 .case-header {
   display: flex; justify-content: space-between; align-items: center;
@@ -30,10 +30,24 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--text-main); out
 }
 .case-header .logo { white-space: nowrap; font-size: 18px; font-weight: 600; letter-spacing: .2px; color: var(--text-main); }
 .case-nav { display: flex; gap: 32px; }
-.case-nav a { font-size: 15px; font-weight: 600; color: var(--text-muted); transition: color 0.3s; position: relative; }
-.case-nav a::after { content: ''; position: absolute; bottom: -4px; left: 0; width: 100%; height: 2px; background-color: var(--accent-lime); transform: scaleX(0); transition: transform 0.3s; }
+.case-nav a { font-size: 15px; font-weight: 600; color: var(--text-muted); transition: color 0.3s; position: relative; display: inline-block; }
+
+/* Линия растягивается из центра (без transform-origin: left) */
+.case-nav a::after { 
+  content: ''; 
+  position: absolute; 
+  bottom: -4px; 
+  left: 0; 
+  width: 100%; 
+  height: 2px; 
+  background-color: var(--accent-lime); 
+  transform: scaleX(0); 
+  transition: transform 0.3s; 
+}
+
 .case-nav a:hover, .case-nav a.active { color: var(--text-main); }
 .case-nav a.active::after { transform: scaleX(1); }
+
 .case-burger { display: none; flex-direction: column; justify-content: space-between; width: 28px; height: 20px; background: none; border: none; cursor: none; padding: 0; z-index: 101; }
 .case-burger span { display: block; width: 100%; height: 2px; background-color: var(--text-main); transition: transform 0.3s ease, opacity 0.3s ease; }
 .case-burger.active span:nth-child(1) { transform: translateY(9px) rotate(45deg); }
@@ -43,6 +57,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--text-main); out
 @media (min-width: 769px) and (max-width: 1024px) { .case-nav { gap: 20px; } }
 @media (min-width: 769px) and (max-width: 860px) { .case-nav { gap: 12px; } .case-nav a { font-size: 14px; } }
 
+/* МОБИЛЬНОЕ МЕНЮ (КАК В МОНТЕССОРИ) */
 @media (max-width: 768px) {
   .case-burger { display: flex; }
   .case-nav {
@@ -51,12 +66,13 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--text-main); out
     padding: 30px 5%; flex-direction: column; gap: 20px; border-bottom: 1px solid rgba(0,0,0,0.05);
   }
   .case-nav.active { display: flex; }
-  .case-nav a { font-size: 18px; padding: 10px 0; }
-  .case-nav a::after { display: none; }
+  .case-nav a { font-size: 18px; padding: 10px 0; display: block; width: 100%; }
+  /* Возвращаем подсветку на всю ширину в мобильной версии */
+  .case-nav a::after { display: block; bottom: 0; }
 }
 
 /* =========================================================
-КНОПКА «НА ГЛАВНУЮ» (как в CURE)
+КНОПКА «НА ГЛАВНУЮ»
 ========================================================= */
 .back-home {
   position: fixed; top: calc(var(--header-h) + 12px); left: 5%; z-index: 99;
@@ -222,19 +238,69 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--text-main); out
 .lb-backdrop { position: absolute; inset: 0; background: radial-gradient(900px 600px at 12% -8%, rgba(48,184,144,.16), transparent 60%), radial-gradient(800px 600px at 105% 108%, rgba(245,112,105,.14), transparent 60%), rgba(15,17,16,.92); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
 .lb-shell { position: relative; z-index: 1; width: min(1240px, 100%); max-height: calc(100vh - 40px); display: flex; flex-direction: column; gap: 18px; padding: 6px 10px; overflow-y: auto; overflow-x: hidden; transform: translateY(16px) scale(.985); transition: transform .3s cubic-bezier(.22,.9,.32,1); scrollbar-width: thin; scrollbar-color: var(--accent-lime) rgba(255,255,255,.08); }
 .lightbox.open .lb-shell { transform: none; }
-.lb-head { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; color: var(--white); }
-.lb-head-text { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+
+/* ИСПРАВЛЕНИЕ ШАПКИ ГАЛЕРЕИ: КРЕСТИК ВСЕГДА СПРАВА И НЕ ПЕРЕНОСИТСЯ */
+.lb-head { 
+    display: flex; 
+    align-items: center; 
+    gap: 16px; 
+    flex-wrap: nowrap; /* Запрещаем перенос строк */
+    color: var(--white); 
+    width: 100%;
+}
+.lb-head-text { 
+    display: flex; 
+    flex-direction: column; 
+    gap: 4px; 
+    min-width: 0; 
+    flex: 1; /* Текст занимает свободное место */
+}
 .lb-kicker { font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--accent-lime); }
-.lb-title { font-size: clamp(20px, 3vw, 28px); color: var(--white); margin: 0; }
-.lb-counter { margin-left: auto; font-family: 'Manrope', sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 1.5px; color: #B9BEB8; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.12); padding: 8px 14px; border-radius: 100px; white-space: nowrap; }
-.lb-close { width: 44px; height: 44px; flex-shrink: 0; border-radius: 50%; border: 1px solid rgba(255,255,255,.25); background: transparent; color: var(--white); font-size: 20px; line-height: 1; display: flex; align-items: center; justify-content: center; transition: background-color .3s, border-color .3s, transform .3s; }
+.lb-title { 
+    font-size: clamp(20px, 3vw, 28px); 
+    color: var(--white); 
+    margin: 0; 
+    white-space: nowrap; 
+    overflow: hidden; 
+    text-overflow: ellipsis; /* Обрезаем длинный текст троеточием */
+}
+.lb-counter { 
+    margin-left: auto; 
+    font-family: 'Manrope', sans-serif; 
+    font-size: 13px; 
+    font-weight: 700; 
+    letter-spacing: 1.5px; 
+    color: #B9BEB8; 
+    background: rgba(255,255,255,.07); 
+    border: 1px solid rgba(255,255,255,.12); 
+    padding: 8px 14px; 
+    border-radius: 100px; 
+    white-space: nowrap; 
+    flex-shrink: 0; /* Запрещаем сжиматься */
+}
+.lb-close { 
+    width: 44px; 
+    height: 44px; 
+    flex-shrink: 0; /* Запрещаем сжиматься */
+    border-radius: 50%; 
+    border: 1px solid rgba(255,255,255,.25); 
+    background: transparent; 
+    color: var(--white); 
+    font-size: 20px; 
+    line-height: 1; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    transition: background-color .3s, border-color .3s, transform .3s; 
+}
 /* КРЕСТИК ГОРИТ КРАСНЫМ ПРИ НАВЕДЕНИИ */
 .lb-close:hover { 
   background: #F57069; 
   border-color: #F57069; 
   transform: rotate(90deg); 
 }
-.lb-main { display: flex; align-items: center; gap: 18px; min-height: 0; }
+
+.lb-main { display: flex; align-items: center; gap: 18px; min-height: 0; overflow: hidden; }
 .lb-arrow { width: 52px; height: 52px; flex-shrink: 0; border-radius: 50%; border: 1px solid rgba(255,255,255,.25); background: rgba(255,255,255,.04); color: var(--white); display: flex; align-items: center; justify-content: center; transition: background-color .3s, color .3s, border-color .3s, transform .3s; }
 .lb-arrow svg { width: 20px; height: 20px; }
 .lb-arrow:hover { background: var(--accent-lime); color: var(--text-main); border-color: var(--accent-lime); transform: scale(1.06); }
@@ -323,7 +389,7 @@ REDUCED MOTION
   .alpha-track, .hero-art, .hs-star-1, .hs-star-2 { animation: none !important; }
   .v-column img:hover, .back-home:hover, .gallery-btn:hover, .lb-arrow:hover, .lb-close:hover, .lb-thumb:hover, .to-top:hover .to-top-arrow { transform: none; }
   .v-column img, .mkt img { transition: none; }
-  .v-marquee { overflow-x: auto; scrollbar-width: thin; scrollbar-color: var(--cure-teal) rgba(17,19,18,.08); }
+  .v-marquee { overflow-x: auto; scrollbar-width: thin; scrollbar-color: var(--accent-lime) rgba(17,19,18,.08); }
   .lightbox, .lb-shell { transition: none; }
   .lb-stage.swap-next, .lb-stage.swap-prev, .lb-slot.is-active img { animation: none !important; }
 }
