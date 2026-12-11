@@ -237,9 +237,9 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--text-main); out
 .lb-arrow svg { width: 20px; height: 20px; }
 .lb-arrow:hover { background: var(--accent-lime); color: var(--text-main); border-color: var(--accent-lime); transform: scale(1.06); }
 .lb-arrow:active { transform: scale(.94); }
-.lb-stage { flex: 1; min-width: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; align-items: center; justify-items: center; padding-top: 24px; touch-action: pan-y; }
+.lb-stage { flex: 1; min-width: 0; display: grid; grid-template-columns: 1fr; gap: 20px; align-items: center; justify-items: center; padding-top: 24px; touch-action: pan-y; }
 .lb-slot { margin: 0; position: relative; display: flex; flex-direction: column; justify-content: flex-start; transition: transform .3s; }
-.lb-slot img { display: block; width: auto; height: auto; max-width: 100%; max-height: min(56vh, 520px); border-radius: 20px; border: 1px solid rgba(255,255,255,.1); background: var(--white); box-shadow: 0 24px 60px rgba(0,0,0,.5); transition: box-shadow .3s; }
+.lb-slot img { display: block; width: auto; height: auto; max-width: 100%; max-height: min(52.5vh, 600px); border-radius: 20px; border: 1px solid rgba(255,255,255,.1); background: var(--white); box-shadow: 0 24px 60px rgba(0,0,0,.5); transition: box-shadow .3s; }
 .lb-slot.is-active { transform: translateY(-6px); }
 .lb-slot.is-active img { box-shadow: 0 0 0 3px var(--accent-lime), 0 24px 60px rgba(0,0,0,.55); animation: lbPop .4s cubic-bezier(.175,.885,.32,1.275); }
 .lb-slot-num { position: absolute; bottom: calc(100% + 8px); left: 2px; margin: 0; white-space: nowrap; font-family: 'Manrope', sans-serif; font-size: 12px; font-weight: 800; letter-spacing: 1px; color: rgba(255,255,255,.7); background: transparent; transition: color .3s; }
@@ -273,8 +273,8 @@ TOAST
   .case-hero { padding-top: calc(var(--header-h) + 64px); }
   .case-hero-inner { grid-template-columns: 1fr; }
   .case-hero-visual { height: 460px; max-width: 560px; margin: 0 auto; width: 100%; }
-  .lb-stage { grid-template-columns: repeat(2, 1fr); gap: 14px; padding-top: 20px; }
-  .lb-slot img { max-height: min(26vh, 230px); }
+  .lb-stage { grid-template-columns: 1fr; gap: 14px; padding-top: 20px; }
+  .lb-slot img { max-height: min(49.5vh, 480px); }
   .lb-arrow { width: 44px; height: 44px; }
   .lb-main { gap: 10px; }
   .lb-thumb { width: 60px; }
@@ -288,8 +288,8 @@ TOAST
   .case-section, .marquee-section { padding: 70px 0; }
   .case-section { padding-left: 5%; padding-right: 5%; }
   .marquee-toolbar { flex-direction: column; align-items: flex-start; }
-  .lb-stage { grid-template-columns: repeat(2, 1fr); gap: 14px; padding-top: 18px; }
-  .lb-slot img { max-height: min(34vh, 320px); border-radius: 14px; }
+  .lb-stage { grid-template-columns: 1fr; gap: 14px; padding-top: 18px; }
+  .lb-slot img { max-height: min(43.5vh, 375px); border-radius: 14px; }
   .lb-slot-num { font-size: 11px; bottom: calc(100% + 6px); }
   .lb-counter { font-size: 12px; padding: 6px 12px; }
   .lb-shell { gap: 12px; }
@@ -298,7 +298,7 @@ TOAST
 @media (max-width: 560px) {
   .case-hero-visual { height: 400px; }
   .lb-stage { padding-top: 16px; }
-  .lb-slot img { max-height: min(30vh, 240px); border-radius: 12px; }
+  .lb-slot img { max-height: min(39vh, 315px); border-radius: 12px; }
   .lb-slot-num { font-size: 10px; bottom: calc(100% + 5px); }
   .lb-counter { font-size: 12px; padding: 6px 12px; }
 }
