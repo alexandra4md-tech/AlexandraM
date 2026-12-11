@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Graphic & Print | Александра Молчан</title>
+    
+    <!-- FAVICON -->
+    <link rel="icon" type="image/svg+xml" href="images/AM.svg">
+    <link rel="apple-touch-icon" href="images/AM.svg">
+    
+    <!-- Шрифты -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700&family=Playpen+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="case-print-styles.css">
+</head>
+<body class="case-page">
+
+    <!-- Кастомный курсор -->
+    <div id="cursor" class="custom-cursor"></div>
+
+    <!-- Ссылка для доступности -->
+    <a href="#main" class="skip-link">Перейти к содержанию</a>
+
+    <!-- ХЕДЕР -->
+    <header class="case-header">
+        <a href="index.html" class="logo">Александра Молчан</a>
+        <nav class="case-nav" id="case-nav" aria-label="Навигация по кейсу">
+            <a href="#about">О проекте</a>
+            <a href="#marketing">Реклама</a>
+            <a href="#identity">Айдентика</a>
+            <a href="#editorial">Верстка</a>
+        </nav>
+        <button class="case-burger" id="case-burger" aria-expanded="false" aria-controls="case-nav" aria-label="Открыть меню">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <!-- Кнопка На главную -->
+    <a href="index.html" class="back-home">
+        <span class="back-arrow">←</span> На главную
+    </a>
+
+    <main id="main">
+        
+        <!-- ИНТРО -->
+        <section class="case-hero" id="hero">
+            <div class="case-hero-inner">
+                <div class="case-hero-text">
+                    <div class="case-tagline">Кейс · Graphic Design & Print · Минск</div>
+<h1 class="case-title">Графический <br>дизайн <br><span class="hl">и принт</span></h1>
+                    <p class="case-subtitle">Разработка визуальных концепций, айдентики и полиграфической продукции. От цифровых баннеров до печатных евробуклетов.</p>
+                    
+                    <ul class="case-tags">
+                        <li class="case-tag tag-lime">Graphic Design</li>
+                        <li class="case-tag tag-peach">Branding</li>
+                        <li class="case-tag tag-white">Print & Layout</li>
+                    </ul>
+
+                    <ul class="case-meta">
+                        <li>
+                            <span>Роль</span>
+                            <b>Графический дизайнер</b>
+                        </li>
+                        <li>
+                            <span>Инструменты</span>
+                            <b>Adobe Illustrator, Adobe Photoshop, Adobe InDesign, CorelDRAW</b>
+                        </li>
+                    </ul>
+                </div>
+                <div class="case-hero-visual">
+                    <!-- Фото для блока 1 -->
+                    <img src="images/print/print.webp" alt="Графический дизайн и принт" class="hero-art">
+                    <span class="hs-star hs-star-1">✦</span>
+                    <span class="hs-star hs-star-2">✦</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 01 О ПРОЕКТЕ -->
+        <section class="case-section" id="about">
+            <div class="section-head">
+                <span class="section-index">01</span>
+                <h2>О проекте</h2>
+            </div>
+            <p class="lead-text">В данном кейсе собраны проекты, демонстрирующие полный цикл работы с графикой: от создания рекламных креативов для digital-среды до верстки сложных полиграфических материалов. В каждой работе учтены технические требования предпечатной подготовки, а также выдержан единый визуальный стиль брендов.</p>
+        </section>
+
+        <!-- 02 РЕКЛАМА И DIGITAL -->
+        <section class="marquee-section" id="marketing">
+            <div class="section-inner">
+                <div class="section-head">
+                    <span class="section-index">02</span>
+                    <h2>Реклама и Digital</h2>
+                </div>
+                <p class="section-lead">Рекламные креативы и баннеры для соцсетей, наружной рекламы и веб-среды.</p>
+                
+                <div class="marquee-toolbar">
+                    <p class="marquee-hint"><span aria-hidden="true">✦</span>Нажмите на картинку, чтобы открыть галерею</p>
+                    <button class="gallery-btn" type="button" data-gallery="marketing" aria-haspopup="dialog">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                        Смотреть все
+                    </button>
+                </div>
+            </div>
+            
+            <div class="h-marquee-container">
+                <div class="h-marquee-track" data-gallery="marketing">
+                    <img src="images/print/1r.webp" alt="Реклама в Instagram">
+                    <img src="images/print/2r.webp" alt="Уличный баннер">
+                    <img src="images/print/3r.webp" alt="Реклама на компьютере">
+                </div>
+            </div>
+        </section>
+
+        <!-- 03 АЙДЕНТИКА -->
+        <section class="marquee-section" id="identity">
+            <div class="section-inner">
+                <div class="section-head">
+                    <span class="section-index">03</span>
+                    <h2>Фирменный стиль и айдентика</h2>
+                </div>
+                <p class="section-lead">Разработка корпоративных визиток и конвертов для деловой коммуникации.</p>
+                
+                <div class="marquee-toolbar">
+                    <p class="marquee-hint"><span aria-hidden="true">✦</span>Нажмите на картинку, чтобы открыть галерею</p>
+                    <button class="gallery-btn" type="button" data-gallery="identity" aria-haspopup="dialog">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                        Смотреть все
+                    </button>
+                </div>
+            </div>
+            
+            <div class="h-marquee-container">
+                <div class="h-marquee-track" data-gallery="identity">
+                    <img src="images/print/c1.webp" alt="Визитка 1">
+                    <img src="images/print/c2.webp" alt="Визитка 2">
+                    <img src="images/print/c3.webp" alt="Визитка 3">
+                    <img src="images/print/k1.webp" alt="Конверт 1">
+                    <img src="images/print/k2.webp" alt="Конверт 2">
+                    <img src="images/print/k3.webp" alt="Конверт 3">
+                </div>
+            </div>
+        </section>
+
+        <!-- 04 ВЕРСТКА И ПОЛИГРАФИЯ -->
+        <section class="marquee-section" id="editorial">
+            <div class="section-inner">
+                <div class="section-head">
+                    <span class="section-index">04</span>
+                    <h2>Верстка и полиграфия</h2>
+                </div>
+                <p class="section-lead">Печатная продукция: от флаеров и купонов до верстки книжных разворотов и евробуклетов.</p>
+                
+                <div class="marquee-toolbar">
+                    <p class="marquee-hint"><span aria-hidden="true">✦</span>Нажмите на картинку, чтобы открыть галерею</p>
+                    <button class="gallery-btn" type="button" data-gallery="editorial" aria-haspopup="dialog">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                        Смотреть все
+                    </button>
+                </div>
+            </div>
+            
+            <div class="h-marquee-container">
+                <div class="h-marquee-track" data-gallery="editorial">
+                    <img src="images/print/p1.webp" alt="Документ Монтессори">
+                    <img src="images/print/p2.webp" alt="Рекламный флаер">
+                    <img src="images/print/p3.webp" alt="Скидочный купон">
+                    <img src="images/print/p4.webp" alt="Разворот детской книги">
+                    <img src="images/print/p5.webp" alt="Страница из журнала">
+                    <img src="images/print/p6.webp" alt="Евробуклет 1">
+                    <img src="images/print/p7.webp" alt="Евробуклет 2">
+                </div>
+            </div>
+        </section>
+
+        <!-- ФИНАЛ -->
+        <section class="case-final">
+            <h2>Спасибо за внимание ✦</h2>
+            <p>Больше проектов — в общем портфолио.</p>
+            <div class="final-buttons">
+                <a href="index.html#cases" class="btn btn-white">Ко всем кейсам</a>
+                <a href="index.html#contacts" class="btn btn-dark">Связаться со мной ↗</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Футер -->
+    <footer class="case-footer">
+        <span>© 2026 Александра Молчан</span>
+        <button class="to-top" id="to-top">
+            Наверх <span class="to-top-arrow">↑</span>
+        </button>
+    </footer>
+
+    <!-- Кастомный скроллбар -->
+    <div class="custom-scrollbar" id="customScrollbar"></div>
+
+    <!-- Toast уведомления -->
+    <div id="toast" role="alert" aria-live="assertive">
+        <div class="toast-icon">✓</div>
+        <span id="toast-msg">Скопировано!</span>
+        <button class="toast-close" id="toast-close" aria-label="Закрыть уведомление">×</button>
+    </div>
+
+    <!-- Лайтбокс -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lb-title" hidden>
+        <div class="lb-backdrop" data-lb-close></div>
+        <div class="lb-shell">
+            <div class="lb-head">
+                <div class="lb-head-text">
+                    <span class="lb-kicker">Портфолио · Галерея</span>
+                    <h3 class="lb-title" id="lb-title">Изображения</h3>
+                </div>
+                <span class="lb-counter" id="lb-counter" aria-live="polite">1 / 1</span>
+                <button class="lb-close" id="lb-close" type="button" aria-label="Закрыть галерею">×</button>
+            </div>
+            <div class="lb-main">
+                <button class="lb-arrow" id="lb-prev" type="button" aria-label="Предыдущие">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+                </button>
+                <div class="lb-stage" id="lb-stage"></div>
+                <button class="lb-arrow" id="lb-next" type="button" aria-label="Следующие">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+                </button>
+            </div>
+            <div class="lb-thumbs" id="lb-thumbs"></div>
+        </div>
+    </div>
+
+    <script src="case-print-script.js"></script>
+</body>
+</html>
