@@ -317,7 +317,7 @@ a:focus-visible, button:focus-visible {
   color: var(--text-muted);
   margin: 56px 0 20px;
 }
-.sub-label span { color: var(--bmm-orange); margin-right: 6px; }
+.sub-label span { color: var(--accent-lime); margin-right: 6px; } /* Был оранжевый */
 
 /* Фото-артефакты */
 .artifact { margin: 0; }
@@ -603,7 +603,7 @@ a:focus-visible, button:focus-visible {
   transform: translate(-50%, -58%);
   font-family: 'Montserrat', sans-serif; font-weight: 800;
   font-size: clamp(140px, 20vw, 220px);
-  color: rgba(244,189,63,.35);
+  color: rgba(217, 242, 135, 0.5); /* Был желто-оранжевый, стал лаймовый с прозрачностью */
   pointer-events: none;
 }
 .font-name {
@@ -803,7 +803,8 @@ html.lb-open #customScrollbar { opacity: 0; pointer-events: none; }
   transition: background-color .3s, border-color .3s, transform .3s;
 }
 .lb-close:hover {
-  background: var(--bmm-orange-ink); border-color: var(--bmm-orange-ink);
+  background: #F57069; 
+  border-color: #F57069; 
   transform: rotate(90deg);
 }
 .lb-main { display: flex; align-items: center; gap: 18px; min-height: 0; }
