@@ -85,12 +85,20 @@ window.addEventListener('scroll', () => {
     });
 });
 
-// 5. ГАЛЕРЕЯ (ИДЕАЛЬНЫЙ БЕСШЕВНЫЙ ЦИКЛ)
+// 5. ГАЛЕРЕЯ (ИДЕАЛЬНЫЙ БЕСШЕВНЫЙ ЦИКЛ БЕЗ РЫВКОВ)
 const track1 = document.getElementById('track1');
 const track2 = document.getElementById('track2');
 
-track1.innerHTML += track1.innerHTML;
-track2.innerHTML += track2.innerHTML;
+// Правильное клонирование контента (чтобы не ломать DOM и не сбрасывать ховеры)
+function cloneTrackContent(track) {
+    const children = Array.from(track.children);
+    children.forEach(child => {
+        const clone = child.cloneNode(true);
+        track.appendChild(clone);
+    });
+}
+cloneTrackContent(track1);
+cloneTrackContent(track2);
 
 let offset1 = 0, offset2 = 0;
 let speed1 = 1, speed2 = 1;
@@ -98,43 +106,59 @@ let targetSpeed1 = 1, targetSpeed2 = 1;
 let halfWidth1 = 0, halfWidth2 = 0;
 let isInitialized = false;
 
-// ИСПРАВЛЕННАЯ ФУНКЦИЯ РАСЧЕТА ШИРИНЫ (без учета наклона)
+// Точный расчет ширины через getBoundingClientRect
 function calculateWidths() {
     const children1 = track1.children;
     if (children1.length > 1) {
-        let width = 0;
-        const halfCount = Math.floor(children1.length / 2);
-        for (let i = 0; i < halfCount; i++) {
-            width += children1[i].offsetWidth; // Берем точную ширину
-            const style = window.getComputedStyle(children1[i]);
-            width += parseFloat(style.marginRight) || 0; // Добавляем отступы
-        }
-        halfWidth1 = width;
+        const firstRect = children1[0].getBoundingClientRect();
+        const midRect = children1[children1.length / 2].getBoundingClientRect();
+        halfWidth1 = midRect.left - firstRect.left;
     }
 
     const children2 = track2.children;
     if (children2.length > 1) {
-        let width = 0;
-        const halfCount = Math.floor(children2.length / 2);
-        for (let i = 0; i < halfCount; i++) {
-            width += children2[i].offsetWidth;
-            const style = window.getComputedStyle(children2[i]);
-            width += parseFloat(style.marginRight) || 0;
-        }
-        halfWidth2 = width;
+        const firstRect = children2[0].getBoundingClientRect();
+        const midRect = children2[children2.length / 2].getBoundingClientRect();
+        halfWidth2 = midRect.left - firstRect.left;
     }
     
-    if (!isInitialized && halfWidth2 > 0) {
+    // Инициализируем стартовое положение только когда ширина посчитана
+    if (!isInitialized && halfWidth1 > 0 && halfWidth2 > 0) {
+        offset1 = 0;
         offset2 = -halfWidth2;
         isInitialized = true;
     }
 }
 
+// Ждем загрузки ВСЕХ картинок, иначе ширина будет неверной
+const galleryImages = document.querySelectorAll('.gallery-box img');
+let loadedImagesCount = 0;
+galleryImages.forEach(img => {
+    if (img.complete) {
+        loadedImagesCount++;
+    } else {
+        img.addEventListener('load', () => {
+            loadedImagesCount++;
+            if (loadedImagesCount >= galleryImages.length) calculateWidths();
+        });
+        img.addEventListener('error', () => {
+            loadedImagesCount++;
+            if (loadedImagesCount >= galleryImages.length) calculateWidths();
+        });
+    }
+});
+
 window.addEventListener('load', calculateWidths);
 window.addEventListener('resize', calculateWidths);
-calculateWidths();
+if (loadedImagesCount >= galleryImages.length) calculateWidths();
 
 function animateMarquee() {
+    // Если картинки еще не загрузились, просто ждем
+    if (!isInitialized) {
+        requestAnimationFrame(animateMarquee);
+        return;
+    }
+
     offset1 -= speed1;
     if (offset1 <= -halfWidth1) {
         offset1 += halfWidth1;
@@ -154,6 +178,7 @@ function animateMarquee() {
 }
 animateMarquee();
 
+// Вешаем события ховера заново (включая клонированные элементы)
 document.querySelectorAll('.gallery-box').forEach(box => {
     box.addEventListener('mouseenter', () => { 
         targetSpeed1 = 0.1; 
