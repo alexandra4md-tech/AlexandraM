@@ -148,10 +148,9 @@ document.addEventListener('DOMContentLoaded', () => {
   if (GALLERIES['identity']) GALLERIES['identity'].title = 'Фирменный стиль и айдентика';
   if (GALLERIES['editorial']) GALLERIES['editorial'].title = 'Верстка и полиграфия';
 
-  const getPerPage = () => window.innerWidth <= 768 ? 2 : 4;
-  function perPageFor(key) {
-    const g = GALLERIES[key];
-    return g && g.single ? 1 : getPerPage();
+  /* Галерея всегда показывает 1 изображение за раз */
+  function perPageFor() {
+    return 1;
   }
   function galleryItems(key) {
     const g = GALLERIES[key];
@@ -201,7 +200,7 @@ document.addEventListener('DOMContentLoaded', () => {
       lbStage.appendChild(slot);
     }
 
-    lbCounter.textContent = `${start + 1}–${end} / ${items.length}`;
+    lbCounter.textContent = `${start + 1} / ${items.length}`;
 
     $$('.lb-thumb', lbThumbs).forEach((t, i) => {
       const on = i === lbState.active;
@@ -328,7 +327,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // Привязка кликов по картинкам в лентах
-    $$('.h-marquee-track img').forEach((img, i) => {
+    $$('.h-marquee-track img').forEach((img) => {
       img.addEventListener('click', (e) => {
         e.preventDefault();
         const track = img.closest('.h-marquee-track');
