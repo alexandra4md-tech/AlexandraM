@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Иллюстрации | Александра Молчан</title>
+    
+    <!-- FAVICON (Оставлено как есть) -->
+    <link rel="icon" type="image/svg+xml" href="images/AM.svg">
+    <link rel="apple-touch-icon" href="images/AM.svg">
+    
+    <!-- Шрифты -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700&family=Playpen+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="case-illustration-styles.css">
+</head>
+<body class="case-page">
+
+    <!-- Кастомный курсор (Оставлено как есть) -->
+    <div id="cursor" class="custom-cursor"></div>
+
+    <!-- Ссылка для доступности -->
+    <a href="#main" class="skip-link">Перейти к содержанию</a>
+
+    <!-- ХЕДЕР (структура как в CURE, изменены только пункты меню) -->
+    <header class="case-header">
+        <a href="index.html" class="logo">Александра Молчан</a>
+        <nav class="case-nav" id="case-nav" aria-label="Навигация по кейсу">
+            <a href="#about">О проекте</a>
+            <a href="#vector1">Вектор 1</a>
+            <a href="#vector2">Вектор 2</a>
+            <a href="#raster">Растровая графика</a>
+        </nav>
+        <button class="case-burger" id="case-burger" aria-expanded="false" aria-controls="case-nav" aria-label="Открыть меню">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <!-- Кнопка На главную (Оставлено как есть) -->
+    <a href="index.html" class="back-home">
+        <span class="back-arrow">←</span> На главную
+    </a>
+
+    <main id="main">
+        
+        <!-- ИНТРО -->
+        <section class="case-hero" id="hero">
+            <div class="case-hero-inner">
+                <div class="case-hero-text">
+                    <div class="case-tagline">Кейс · Illustration & Graphic Design · Минск</div>
+                    <h1 class="case-title">Иллюстрации: <br><span class="hl">растр и вектор</span></h1>
+                    <p class="case-subtitle">Создание графики под разные задачи: от строгой векторной инфографики до фактурных растровых изображений.</p>
+                    
+                    <ul class="case-tags">
+                        <li class="case-tag tag-lime">Illustration</li>
+                        <li class="case-tag tag-peach">Vector Art</li>
+                        <li class="case-tag tag-white">Raster</li>
+                    </ul>
+
+                    <ul class="case-meta">
+                        <li>
+                            <span>Роль</span>
+                            <b>Иллюстратор, Графический дизайнер</b>
+                        </li>
+                        <li>
+                            <span>Инструменты</span>
+                            <b>Adobe Illustrator, Adobe Photoshop</b>
+                        </li>
+                    </ul>
+                </div>
+                <div class="case-hero-visual">
+                    <!-- Фото для 1 блока -->
+                    <img src="images/illustration/illustration.webp" alt="Иллюстрации" class="hero-art">
+                    <span class="hs-star hs-star-1">✦</span>
+                    <span class="hs-star hs-star-2">✦</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 01 О ПРОЕКТЕ -->
+        <section class="case-section" id="about">
+            <div class="section-head">
+                <span class="section-index">01</span>
+                <h2>О проекте</h2>
+            </div>
+            <p class="lead-text">В данном кейсе собраны работы, выполненные в двух разных техниках. Векторная графика позволяет создавать чистые, масштабируемые и строгие иллюстрации для бизнеса и digital-среды. Растровая графика дает свободу в передаче фактур, теней и живописных деталей.</p>
+        </section>
+
+        <!-- 02 ВЕКТОР 1 -->
+        <section class="marquee-section" id="vector1">
+            <div class="section-inner">
+                <div class="section-head">
+                    <span class="section-index">02</span>
+                    <h2>Векторная графика (Серия 1)</h2>
+                </div>
+                <p class="section-lead">Чистые формы, ирония и характер. Иллюстрации для соцсетей и digital-проектов.</p>
+                
+                <div class="marquee-toolbar">
+                    <p class="marquee-hint"><span aria-hidden="true">✦</span>Наведите на экран — он приблизится, а лента замедлится</p>
+                    <button class="gallery-btn" type="button" data-gallery="illu3" aria-haspopup="dialog">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                        Смотреть все 4 иллюстрации
+                    </button>
+                </div>
+            </div>
+            <div class="v-marquee" id="illu3-marquee"></div>
+        </section>
+
+        <!-- 03 ВЕКТОР 2 -->
+        <section class="marquee-section" id="vector2">
+            <div class="section-inner">
+                <div class="section-head">
+                    <span class="section-index">03</span>
+                    <h2>Векторная графика (Серия 2)</h2>
+                </div>
+                <p class="section-lead">Корпоративная и UI-иллюстрация. Наглядные метафоры для презентаций и лендингов.</p>
+                
+                <div class="marquee-toolbar">
+                    <p class="marquee-hint"><span aria-hidden="true">✦</span>Наведите на экран — он приблизится, а лента замедлится</p>
+                    <button class="gallery-btn" type="button" data-gallery="illu2" aria-haspopup="dialog">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                        Смотреть все 10 иллюстраций
+                    </button>
+                </div>
+            </div>
+            <div class="v-marquee" id="illu2-marquee"></div>
+        </section>
+
+        <!-- 04 РАСТРОВАЯ ГРАФИКА -->
+        <section class="marquee-section" id="raster">
+            <div class="section-inner">
+                <div class="section-head">
+                    <span class="section-index">04</span>
+                    <h2>Растровая графика</h2>
+                </div>
+                <p class="section-lead">Живописные и фактурные иллюстрации, созданные с помощью цифровой кисти.</p>
+                
+                <div class="marquee-toolbar">
+                    <p class="marquee-hint"><span aria-hidden="true">✦</span>Наведите на экран — он приблизится, а лента замедлится</p>
+                    <button class="gallery-btn" type="button" data-gallery="illu1" aria-haspopup="dialog">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                        Смотреть все 16 иллюстраций
+                    </button>
+                </div>
+            </div>
+            <div class="v-marquee" id="illu1-marquee"></div>
+        </section>
+
+        <!-- ФИНАЛ -->
+        <section class="case-final">
+            <h2>Спасибо за внимание ✦</h2>
+            <p>Больше проектов — в общем портфолио.</p>
+            <div class="final-buttons">
+                <a href="index.html#cases" class="btn btn-white">Ко всем кейсам</a>
+                <a href="index.html#contacts" class="btn btn-dark">Связаться со мной ↗</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Футер (Оставлено как есть) -->
+    <footer class="case-footer">
+        <span>© 2026 Александра Молчан</span>
+        <button class="to-top" id="to-top">
+            Наверх <span class="to-top-arrow">↑</span>
+        </button>
+    </footer>
+
+    <!-- Кастомный скроллбар (Оставлено как есть) -->
+    <div class="custom-scrollbar" id="customScrollbar"></div>
+
+    <!-- Toast уведомления (Оставлено как есть) -->
+    <div id="toast" role="alert" aria-live="assertive">
+        <div class="toast-icon">✓</div>
+        <span id="toast-msg">Скопировано!</span>
+        <button class="toast-close" id="toast-close" aria-label="Закрыть уведомление">×</button>
+    </div>
+
+    <!-- Лайтбокс (Оставлено как есть) -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lb-title" hidden>
+        <div class="lb-backdrop" data-lb-close></div>
+        <div class="lb-shell">
+            <div class="lb-head">
+                <div class="lb-head-text">
+                    <span class="lb-kicker">Иллюстрации · Галерея</span>
+                    <h3 class="lb-title" id="lb-title">Иллюстрации</h3>
+                </div>
+                <span class="lb-counter" id="lb-counter" aria-live="polite">1–4 / 4</span>
+                <button class="lb-close" id="lb-close" type="button" aria-label="Закрыть галерею">×</button>
+            </div>
+            <div class="lb-main">
+                <button class="lb-arrow" id="lb-prev" type="button" aria-label="Предыдущие">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+                </button>
+                <div class="lb-stage" id="lb-stage"></div>
+                <button class="lb-arrow" id="lb-next" type="button" aria-label="Следующие">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+                </button>
+            </div>
+            <div class="lb-thumbs" id="lb-thumbs"></div>
+        </div>
+    </div>
+
+    <script src="case-illustration-script.js"></script>
+</body>
+</html>
