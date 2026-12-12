@@ -16,7 +16,6 @@ function renderCursor() {
 }
 renderCursor();
 
-// ВАЖНО: .gallery-box и .project-card добавлены сюда, чтобы кружочек увеличивался при наведении
 const hoverElements = document.querySelectorAll('a, button, .project-card, .gallery-box, .filter-btn');
 hoverElements.forEach(el => {
     el.addEventListener('mouseenter', () => cursor.classList.add('hovering'));
@@ -37,7 +36,7 @@ if (cards.length > 0) {
     });
 }
 
-// 3. ФИЛЬТРАЦИЯ
+// 3. ФИЛЬТРАЦИЯ КЕЙСОВ
 const filterBtns = document.querySelectorAll('.filter-btn');
 const projectCards = document.querySelectorAll('.project-card');
 
@@ -85,16 +84,14 @@ window.addEventListener('scroll', () => {
     });
 });
 
-// 5. ГАЛЕРЕЯ (ИДЕАЛЬНЫЙ БЕСШЕВНЫЙ ЦИКЛ БЕЗ РЫВКОВ)
+// 5. ГАЛЕРЕЯ (бесшовный цикл)
 const track1 = document.getElementById('track1');
 const track2 = document.getElementById('track2');
 
-// Правильное клонирование контента (чтобы не ломать DOM и не сбрасывать ховеры)
 function cloneTrackContent(track) {
     const children = Array.from(track.children);
     children.forEach(child => {
-        const clone = child.cloneNode(true);
-        track.appendChild(clone);
+        track.appendChild(child.cloneNode(true));
     });
 }
 cloneTrackContent(track1);
@@ -106,23 +103,19 @@ let targetSpeed1 = 1, targetSpeed2 = 1;
 let halfWidth1 = 0, halfWidth2 = 0;
 let isInitialized = false;
 
-// Точный расчет ширины через getBoundingClientRect
 function calculateWidths() {
     const children1 = track1.children;
     if (children1.length > 1) {
         const firstRect = children1[0].getBoundingClientRect();
-        const midRect = children1[children1.length / 2].getBoundingClientRect();
+        const midRect = children1[Math.floor(children1.length / 2)].getBoundingClientRect();
         halfWidth1 = midRect.left - firstRect.left;
     }
-
     const children2 = track2.children;
     if (children2.length > 1) {
         const firstRect = children2[0].getBoundingClientRect();
-        const midRect = children2[children2.length / 2].getBoundingClientRect();
+        const midRect = children2[Math.floor(children2.length / 2)].getBoundingClientRect();
         halfWidth2 = midRect.left - firstRect.left;
     }
-    
-    // Инициализируем стартовое положение только когда ширина посчитана
     if (!isInitialized && halfWidth1 > 0 && halfWidth2 > 0) {
         offset1 = 0;
         offset2 = -halfWidth2;
@@ -130,7 +123,6 @@ function calculateWidths() {
     }
 }
 
-// Ждем загрузки ВСЕХ картинок, иначе ширина будет неверной
 const galleryImages = document.querySelectorAll('.gallery-box img');
 let loadedImagesCount = 0;
 galleryImages.forEach(img => {
@@ -153,22 +145,16 @@ window.addEventListener('resize', calculateWidths);
 if (loadedImagesCount >= galleryImages.length) calculateWidths();
 
 function animateMarquee() {
-    // Если картинки еще не загрузились, просто ждем
     if (!isInitialized) {
         requestAnimationFrame(animateMarquee);
         return;
     }
-
     offset1 -= speed1;
-    if (offset1 <= -halfWidth1) {
-        offset1 += halfWidth1;
-    }
+    if (offset1 <= -halfWidth1) offset1 += halfWidth1;
     track1.style.transform = `translate3d(${offset1}px, 0, 0)`;
 
     offset2 += speed2;
-    if (offset2 >= 0) {
-        offset2 -= halfWidth2;
-    }
+    if (offset2 >= 0) offset2 -= halfWidth2;
     track2.style.transform = `translate3d(${offset2}px, 0, 0)`;
 
     speed1 += (targetSpeed1 - speed1) * 0.05;
@@ -178,16 +164,9 @@ function animateMarquee() {
 }
 animateMarquee();
 
-// Вешаем события ховера заново (включая клонированные элементы)
 document.querySelectorAll('.gallery-box').forEach(box => {
-    box.addEventListener('mouseenter', () => { 
-        targetSpeed1 = 0.1; 
-        targetSpeed2 = 0.1; 
-    });
-    box.addEventListener('mouseleave', () => { 
-        targetSpeed1 = 1;
-        targetSpeed2 = 1; 
-    });
+    box.addEventListener('mouseenter', () => { targetSpeed1 = 0.1; targetSpeed2 = 0.1; });
+    box.addEventListener('mouseleave', () => { targetSpeed1 = 1; targetSpeed2 = 1; });
 });
 
 // 6. КАСТОМНЫЙ СКРОЛЛБАР
@@ -325,7 +304,7 @@ scroller.addEventListener('mousedown', (e) => {
     const setScroll = (clientY) => {
         const y = clientY - rect.top;
         const p = Math.max(0, Math.min(1, (y - thumbHeight / 2) / maxThumbTop));
-        window.scrollTo(0, p * maxScroll);
+        window.scrollTo({ top: p * maxScroll, behavior: 'instant' });
     };
 
     setScroll(e.clientY);
@@ -340,7 +319,7 @@ scroller.addEventListener('mousedown', (e) => {
     document.addEventListener('mouseup', onUp);
 });
 
-// 7. ТИПОГРАФИКА
+// 7. ТИПОГРАФИКА (неразрывные пробелы + защита от висячих предлогов)
 function fixPrepositions() {
     const textElements = document.querySelectorAll('p, h1, h2, h3, h4, span, div:not(.ribbon-content):not(.custom-scrollbar):not(.custom-scrollbar-bead):not(.about-photo):not(.about-photo-wrap):not(.footer-links)');
     const prepositions = ['в', 'на', 'с', 'со', 'к', 'по', 'из', 'от', 'до', 'у', 'о', 'об', 'за', 'для', 'при', 'про', 'без', 'через', 'и', 'а', 'но', 'или', 'да', 'ни', 'не'];
@@ -408,14 +387,18 @@ const burger = document.querySelector('.burger-menu');
 const navMenu = document.querySelector('nav');
 
 burger.addEventListener('click', () => {
-    burger.classList.toggle('active');
+    const isOpen = burger.classList.toggle('active');
     navMenu.classList.toggle('active');
+    burger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    burger.setAttribute('aria-label', isOpen ? 'Закрыть меню' : 'Открыть меню');
 });
 
 document.querySelectorAll('nav a').forEach(link => {
     link.addEventListener('click', () => {
         burger.classList.remove('active');
         navMenu.classList.remove('active');
+        burger.setAttribute('aria-expanded', 'false');
+        burger.setAttribute('aria-label', 'Открыть меню');
     });
 });
 
@@ -437,7 +420,19 @@ function hideToast() {
 
 async function copyToClipboard(text, label) {
     try {
-        await navigator.clipboard.writeText(text);
+        if (navigator.clipboard && window.isSecureContext) {
+            await navigator.clipboard.writeText(text);
+        } else {
+            // fallback для старых браузеров / http
+            const tmp = document.createElement('textarea');
+            tmp.value = text;
+            tmp.style.position = 'fixed';
+            tmp.style.opacity = '0';
+            document.body.appendChild(tmp);
+            tmp.select();
+            document.execCommand('copy');
+            document.body.removeChild(tmp);
+        }
         showToast(`${label} скопирован!`);
     } catch (err) {
         console.error('Не удалось скопировать:', err);
